@@ -4,4 +4,4 @@ Product page and setup guide for **GateShield**, an Android gate-phone app with 
 
 - Page: `index.html` (served by GitHub Pages)
 - The APK is supplied to Loopline Media Studio clients through a private download link. It is not stored in this repository.
-- Current version: 1.0.5, APK SHA-256 `2b88c3ffd441b14640abfd417c4813982d3718b73d0302f75c563a7b7f03c064`
+- Current version: 1.0.6, APK SHA-256 `03bd27f641661ca8f250f13734f4d41f0b7b3e97f81cbeb88884e5b96ce8221d`
