@@ -146,8 +146,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.3 · 21.9 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 6226a096b4ccc0f9571b1dab88bb9726030ed788dcf75b463c393797eb63b1d9</p>
+    <div class="meta"><span>Version 1.0.4 · 21.9 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 3fcd963c050be87d39d58439d20a74fdf01b4bbe83663b748e8580eaabc06681</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G, 1, 2 and 3" width="450" height="1000"></div>
@@ -403,6 +403,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
           <tr><td><strong>Default phone app</strong><br>dialer role</td><td>Show GateShield's own call screen ("Flat 101 · Resident 1") instead of the dialer, which would show the number. Calls are refused until it is set.</td><td>Once, in Device &amp; lock (<a href="#s6">step 6</a>)</td></tr>
           <tr><td><strong>Device owner</strong><br>device admin</td><td>Kiosk lock, start on boot, block home, recents, settings and the status bar, re-lock after restart.</td><td>Once, by the <code>adb</code> command</td></tr>
           <tr><td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td><td>Open the gate screen and re-lock after every restart.</td><td>At install</td></tr>
+          <tr><td><strong>Network status</strong><br><code>ACCESS_NETWORK_STATE</code></td><td>Show Wi-Fi, Mobile or Offline in the app's top status strip, since Android's own status bar is hidden while locked. Time, date, SIM signal and battery need no permission.</td><td>At install</td></tr>
           <tr><td><strong>Internet</strong><br><code>INTERNET</code></td><td>Only for the network masking modes (Twilio or your own server). Direct SIM mode works offline.</td><td>At install</td></tr>
         </tbody>
       </table>
@@ -438,7 +439,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.3</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.4</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <a class="credit" href="https://looplinemediastudio.pages.dev/"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="9" fill="none" stroke="#ffe14d" stroke-width="4"/><circle cx="22" cy="17" r="9" fill="none" stroke="#ff2e7e" stroke-width="4"/></svg><span>Made by <b>Loopline Media Studio</b></span></a>
 </div>
