@@ -151,8 +151,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.10 · 22.1 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 2efd6bdee8f533e85e72e703793e6754a29779a09df49e57bb529a29550f3468</p>
+    <div class="meta"><span>Version 1.0.11 · 22.1 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 3d65a4aed3a403b5c76f795b291c6bb792068cd2645770dd4ffff146b9f98a95</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G and 1 to 9 as big coloured tiles in two rows" width="450" height="1000"></div>
@@ -254,15 +254,16 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <span class="num">5</span>
       <h3>Log in as admin and set your PIN</h3>
       <ol>
-        <li>Tap the gate name at the top ("Main Gate") <strong>7 times quickly</strong>. There is no visible admin button, so the watchman won't find it.</li>
+        <li>Tap the name at the top of the gate screen ("Main Gate" until you change it) <strong>7 times quickly</strong>. There is no visible admin button, so the watchman won't find it.</li>
         <li>Enter the starting PIN <code>1234</code>. The login also shows who built the app: Loopline Media Studio.</li>
         <li>GateShield makes you choose a new 4 to 8 digit PIN. 1234 is not accepted again.</li>
+        <li>At the top of the Admin menu, <strong>Name on top of gate screen</strong>: tap <strong>Edit</strong> to type your apartment or building name (for example "Sunrise Apartments"), or tap one of your building names to use it. It shows centred and bold at the top of the gate screen.</li>
       </ol>
     </div>
     <div class="shots">
       <figure><div class="phone"><img src="img/admin-login.jpg" alt="Admin login dialog" loading="lazy" width="450" height="1000"></div><figcaption>Admin login after 7 taps</figcaption></figure>
       <figure><div class="phone"><img src="img/new-pin.jpg" alt="Set a new admin PIN dialog" loading="lazy" width="450" height="1000"></div><figcaption>New PIN is required</figcaption></figure>
-      <figure><div class="phone"><img src="img/admin-menu.jpg" alt="Admin menu with switches for Notes, Alarm and Calculator" loading="lazy" width="450" height="1000"></div><figcaption>Admin menu + tool switches</figcaption></figure>
+      <figure><div class="phone"><img src="img/admin-menu.jpg" alt="Admin menu with the name on top of the gate screen and an Edit button" loading="lazy" width="450" height="1000"></div><figcaption>Admin menu: edit the name</figcaption></figure>
     </div>
   </article>
 
@@ -457,7 +458,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
       <span class="num">E</span>
       <h3>Make GateShield the default phone app</h3>
       <ol>
-        <li>Open GateShield, tap the gate name 7 times, enter your admin PIN.</li>
+        <li>Open GateShield, tap the name at the top 7 times, enter your admin PIN.</li>
         <li><strong>Device &amp; lock › Set as default phone app</strong>.</li>
         <li>Android asks "Set GateShield as your default phone app?". Select <strong>GateShield</strong>, then tap <strong>Set as default</strong>. The gate stays locked while it asks.</li>
       </ol>
@@ -561,7 +562,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.10</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.11</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://looplinemediastudio.pages.dev/"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="9" fill="none" stroke="#ffe14d" stroke-width="4"/><circle cx="22" cy="17" r="9" fill="none" stroke="#ff2e7e" stroke-width="4"/></svg><span>Made by <b>Loopline Media Studio</b></span></a>
