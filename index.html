@@ -83,6 +83,10 @@ code{font:14px ui-monospace,Consolas,monospace;background:var(--panel);padding:1
 .modes{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 12px}
 .modes th,.modes td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .modes th{font-weight:700}
+.access{background:var(--panel);border-top:1px solid var(--line)}
+.access .intro{color:var(--soft);max-width:44em;margin:8px 0 6px}
+.access .step:first-of-type{border-top:0}
+.cmd.out pre{padding-right:16px;color:#9fe2b0}
 .perm .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:20px 48px;align-items:start}
 .perm h2{grid-column:1/-1;margin-bottom:6px}
 .perm h3{margin-bottom:10px}
@@ -120,6 +124,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   </a>
   <a class="l" href="#how">What it does</a>
   <a class="l" href="#guide">Setup guide</a>
+  <a class="l" href="#access">Full access</a>
   <a class="l" href="#permissions">Permissions</a>
   <a class="l" href="#help">Help</a>
   <a class="btn main" href="#download" style="min-height:40px;padding:0 16px;font-size:15px">Get GateShield</a>
@@ -146,8 +151,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.6 · 21.9 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 03bd27f641661ca8f250f13734f4d41f0b7b3e97f81cbeb88884e5b96ce8221d</p>
+    <div class="meta"><span>Version 1.0.7 · 21.9 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 806775c182a29ab5cbb3e107e0f3a2d846764dd607b3f296337aaaafa1e037de</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G, 1, 2 and 3" width="450" height="1000"></div>
@@ -215,7 +220,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
         <li>Connect the phone to the computer and tap <strong>Allow</strong> on the "Allow USB debugging?" prompt.</li>
       </ol>
     </div>
-    <div class="note">Menu names vary a little between phone brands. Root is not needed: GateShield uses Android's built-in device owner mode.</div>
+    <div class="note">Menu names vary a little between phone brands. Root is not needed: GateShield uses Android's built-in device owner mode. Screenshots of every permission step: <a href="#access">Give GateShield full access</a>.</div>
   </article>
 
   <article class="step" id="s3">
@@ -379,6 +384,115 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
   </article>
 </div></main>
 
+<section class="band access" id="access"><div class="wrap">
+  <h2>Give GateShield full access, step by step</h2>
+  <p class="intro">Every permission GateShield needs, in order, with the screens you will see. Screens are from an Android 16 phone; menu names differ a little between brands.</p>
+
+  <article class="step">
+    <div>
+      <span class="num">A</span>
+      <h3>Turn on Developer options</h3>
+      <ol>
+        <li>Open <strong>Settings › About phone</strong>.</li>
+        <li>Tap <strong>Build number</strong> 7 times. Android counts down ("You are now 3 steps away from being a developer") and then says "You are now a developer".</li>
+        <li>If the phone has a screen lock, enter it when asked.</li>
+      </ol>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-build-number.jpg" alt="About phone with the Build number row and the developer countdown message" loading="lazy" width="450" height="1000"></div><figcaption>Tap Build number 7 times</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">B</span>
+      <h3>Turn on USB debugging</h3>
+      <ol>
+        <li>Open <strong>Settings › System › Developer options</strong>.</li>
+        <li>Scroll to <strong>Debugging</strong> and switch on <strong>USB debugging</strong>.</li>
+        <li>Connect the phone to the computer. On the phone, tap <strong>Allow</strong> on "Allow USB debugging?" (tick "Always allow from this computer").</li>
+      </ol>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-usb-debugging.jpg" alt="Developer options with USB debugging switched on" loading="lazy" width="450" height="1000"></div><figcaption>USB debugging on</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">C</span>
+      <h3>Give device owner from the computer</h3>
+      <p>This is the "full access" switch: kiosk lock, start on boot, blocking other apps and settings. Run in PowerShell, in the folder with <code>adb</code> and <code>gateshield.apk</code>:</p>
+      <div class="cmd"><pre>.\adb install gateshield.apk
+.\adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><button class="copy" type="button">Copy</button></div>
+      <p>You should see:</p>
+      <div class="cmd out"><pre>Performing Streamed Install
+Success
+Success: Device owner set to package com.gatecall.intercom/.kiosk.AdminReceiver
+Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></div>
+      <p>"Already some accounts on the device"? Remove all accounts (or factory reset and skip Google sign-in), wait a minute, run the second line again.</p>
+    </div>
+    <div class="note">Device owner works only on a phone with no accounts, and only one app can be device owner. Root is never needed.</div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">D</span>
+      <h3>Phone permissions: granted automatically</h3>
+      <p>As device owner, GateShield gives itself the <strong>Phone</strong> permission (make calls, pick the SIM). There is no "Allow" box to tap.</p>
+      <p>To check: <strong>Settings › Apps › GateShield › Permissions</strong> shows <strong>Phone: Allowed</strong> and "No permissions denied".</p>
+      <p>Alarms, vibration, network status and start-on-boot need no prompt either; Android grants them at install.</p>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-permissions.jpg" alt="App permissions for GateShield: Phone allowed, no permissions denied" loading="lazy" width="450" height="1000"></div><figcaption>Phone: Allowed</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">E</span>
+      <h3>Make GateShield the default phone app</h3>
+      <ol>
+        <li>Open GateShield, tap the gate name 7 times, enter your admin PIN.</li>
+        <li><strong>Device &amp; lock › Set as default phone app</strong>.</li>
+        <li>Android asks "Set GateShield as your default phone app?". Select <strong>GateShield</strong>, then tap <strong>Set as default</strong>. The gate stays locked while it asks.</li>
+      </ol>
+      <p>Android's dialog lists what any phone app <em>may</em> use (camera, contacts, SMS and so on). GateShield only asks for Phone, as step D shows.</p>
+      <p>From the computer instead: <code>.\adb shell cmd role add-role-holder android.app.role.DIALER com.gatecall.intercom</code></p>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-default-dialog.jpg" alt="Android dialog: Set GateShield as your default phone app" loading="lazy" width="450" height="1000"></div><figcaption>Android asks</figcaption></figure>
+      <figure><div class="phone"><img src="img/access-default-choose.jpg" alt="GateShield selected, Set as default enabled" loading="lazy" width="450" height="1000"></div><figcaption>Select GateShield, Set as default</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">F</span>
+      <h3>Check: three green ticks</h3>
+      <p>Device &amp; lock should show <strong>Device owner</strong>, <strong>Default phone app</strong> and <strong>Gate lock active now</strong> all ticked. They update by themselves within a couple of seconds; no restart needed.</p>
+      <p>Here you also choose <strong>Lock screen when idle</strong> (Off, 1, 3, 5 or 10 minutes) and can block USB debugging while locked.</p>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-ticks.jpg" alt="Device and lock screen with three green ticks" loading="lazy" width="450" height="1000"></div><figcaption>All three ticked</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step">
+    <div>
+      <span class="num">G</span>
+      <h3>Full phone access for the admin, when needed</h3>
+      <ol>
+        <li>Device &amp; lock › <strong>Open device</strong>, then confirm. All apps and settings work normally.</li>
+        <li>To lock again: open GateShield and tap <strong>Lock now</strong>, or restart the phone. It always comes back locked.</li>
+      </ol>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/access-open-device.jpg" alt="Open device for admin confirmation" loading="lazy" width="450" height="1000"></div><figcaption>Open device for admin</figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
 <section class="band perm" id="permissions"><div class="wrap">
   <h2>Permissions and rooting</h2>
 
@@ -443,7 +557,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.6</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.7</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <a class="credit" href="https://looplinemediastudio.pages.dev/"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="9" fill="none" stroke="#ffe14d" stroke-width="4"/><circle cx="22" cy="17" r="9" fill="none" stroke="#ff2e7e" stroke-width="4"/></svg><span>Made by <b>Loopline Media Studio</b></span></a>
 </div>
