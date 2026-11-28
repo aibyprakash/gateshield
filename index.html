@@ -151,11 +151,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.9 · 21.9 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: c8d2b15389931955370950c277f9a13e5e4083ed361f9a8cc46d18ec139ed8a1</p>
+    <div class="meta"><span>Version 1.0.10 · 22.1 MB</span><span>Android 9 or newer</span><span>For Loopline Media Studio clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 2efd6bdee8f533e85e72e703793e6754a29779a09df49e57bb529a29550f3468</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
-    <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G, 1, 2 and 3" width="450" height="1000"></div>
+    <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G and 1 to 9 as big coloured tiles in two rows" width="450" height="1000"></div>
     <div class="phone"><img src="img/masked-call.jpg" alt="Call screen showing Flat 101 · Resident 1 with no phone number" width="450" height="1000"></div>
   </div>
 </div></header>
@@ -262,7 +262,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
     <div class="shots">
       <figure><div class="phone"><img src="img/admin-login.jpg" alt="Admin login dialog" loading="lazy" width="450" height="1000"></div><figcaption>Admin login after 7 taps</figcaption></figure>
       <figure><div class="phone"><img src="img/new-pin.jpg" alt="Set a new admin PIN dialog" loading="lazy" width="450" height="1000"></div><figcaption>New PIN is required</figcaption></figure>
-      <figure><div class="phone"><img src="img/admin-menu.jpg" alt="Admin menu" loading="lazy" width="450" height="1000"></div><figcaption>Admin menu</figcaption></figure>
+      <figure><div class="phone"><img src="img/admin-menu.jpg" alt="Admin menu with switches for Notes, Alarm and Calculator" loading="lazy" width="450" height="1000"></div><figcaption>Admin menu + tool switches</figcaption></figure>
     </div>
   </article>
 
@@ -339,20 +339,21 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <span class="num">10</span>
       <h3>Daily use by the watchman</h3>
       <ol>
-        <li>Tap the <strong>floor</strong>, then the <strong>flat</strong>.</li>
-        <li>The flat is shown big at the top so the right one is called. By default the screen shows only the <strong>Call Resident 1 / 2</strong> buttons.</li>
+        <li>Floors 0–9 are big coloured numbers in <strong>two rows</strong> at the top. Tap the <strong>floor</strong>: its flats appear right below on the same page. Tap another floor and the flats change. Each floor keeps its own colour (Google blue, red, yellow, green).</li>
+        <li>Tap the <strong>flat</strong>. Each flat shows one person symbol per resident; a faded flat has no resident.</li>
+        <li>The flat is shown big at the top in its floor's colour, so the right one is called. Below it are two big boxes side by side: <strong>green 1 CALL</strong> for Resident 1 and <strong>blue 2 CALL</strong> for Resident 2. Made for watchmen who are older or cannot read well: numbers, colours and symbols, no reading needed.</li>
         <li>If the admin switched on visitor details, tap <strong>Add</strong> (or <strong>Edit</strong>) to enter name, mobile, purpose, vehicle and persons, then <strong>Done</strong>. A one-line summary stays on screen.</li>
-        <li>Tap <strong>Call Resident 1</strong> or <strong>Call Resident 2</strong>. The call screen shows only the flat and resident.</li>
+        <li>Tap box <strong>1</strong> or <strong>2</strong>. The call screen shows only the flat and resident.</li>
         <li>When the call ends, a pop-up asks <strong>"Did the resident allow the visitor?"</strong>: tap the big <strong>green ✓ Allowed</strong>, <strong>red ✗ Not allowed</strong> or <strong>grey ☎ No answer</strong>. Colours and symbols make it clear without reading. The visit is saved to the Visitor log.</li>
         <li>The <strong>Visitor log</strong> shows each visit with the same big green ✓ / red ✗ / grey ☎ circle and the flat number. Tap a visit to change the answer later, for example when a resident calls back.</li>
         <li>The strip at the top shows the time, date, SIM signal, network and battery. <strong>Double-tap it to lock the screen</strong>: it goes dark with a big clock. <strong>Double-tap anywhere to wake.</strong> Calls and alarms wake it automatically. It also locks by itself after 3 minutes without a touch (admin can change this in Device &amp; lock: Off, 1, 3, 5 or 10 minutes).</li>
-        <li>The buttons along the bottom open the watchman tools: <strong>Visitor log</strong>, <strong>Notes</strong> (shift handover notes kept on the phone), <strong>Alarm</strong> (alarms with a label, once or every day, with Snooze and Stop) and <strong>Calculator</strong>. Other apps stay blocked, so these are built in.</li>
+        <li>The <strong>Visitor log</strong> button is always at the bottom. <strong>Notes</strong> (shift handover notes), <strong>Alarm</strong> (with Snooze and Stop) and <strong>Calculator</strong> are <strong>off by default</strong> to keep the screen simple; the admin turns each on under <strong>Admin → Watchman tools on the gate screen</strong>. Other apps stay blocked, so these are built in.</li>
       </ol>
     </div>
     <div class="shots">
-      <figure><div class="phone"><img src="img/gate-floors.jpg" alt="Choose floor" loading="lazy" width="450" height="1000"></div><figcaption>Choose floor</figcaption></figure>
-      <figure><div class="phone"><img src="img/gate-flats.jpg" alt="Choose flat" loading="lazy" width="450" height="1000"></div><figcaption>Choose flat</figcaption></figure>
-      <figure><div class="phone"><img src="img/call-screen.jpg" alt="Flat 101 shown big with Call Resident 1 button" loading="lazy" width="450" height="1000"></div><figcaption>Flat + call buttons (default)</figcaption></figure>
+      <figure><div class="phone"><img src="img/gate-floors.jpg" alt="Floors 0 to 9 in two rows of coloured tiles" loading="lazy" width="450" height="1000"></div><figcaption>Floors 0–9 in two rows</figcaption></figure>
+      <figure><div class="phone"><img src="img/gate-flats.jpg" alt="Floor 6 chosen, its flats shown below on the same page" loading="lazy" width="450" height="1000"></div><figcaption>Tap floor: flats below</figcaption></figure>
+      <figure><div class="phone"><img src="img/call-screen.jpg" alt="Flat 102 shown big with green box 1 CALL and blue box 2 CALL side by side" loading="lazy" width="450" height="1000"></div><figcaption>Call boxes 1 and 2 side by side</figcaption></figure>
       <figure><div class="phone"><img src="img/call-visitor.jpg" alt="Visitor details card with Edit button above the call buttons" loading="lazy" width="450" height="1000"></div><figcaption>With visitor details on</figcaption></figure>
       <figure><div class="phone"><img src="img/masked-call.jpg" alt="Masked call screen" loading="lazy" width="450" height="1000"></div><figcaption>Masked call: no number</figcaption></figure>
       <figure><div class="phone"><img src="img/answer.jpg" alt="Pop-up after the call: Allowed, Not allowed, No answer" loading="lazy" width="450" height="1000"></div><figcaption>Pop-up after the call</figcaption></figure>
@@ -560,8 +561,9 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.9</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.10</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
+  <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://looplinemediastudio.pages.dev/"><svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="17" r="9" fill="none" stroke="#ffe14d" stroke-width="4"/><circle cx="22" cy="17" r="9" fill="none" stroke="#ff2e7e" stroke-width="4"/></svg><span>Made by <b>Loopline Media Studio</b></span></a>
 </div>
 </footer>
