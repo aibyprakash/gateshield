@@ -1,6 +1,6 @@
-building,floor,flat,resident1_name,resident1_phone,resident2_name,resident2_phone
-Block A,0,001,Rohit Sharma,9876543210,Neha Sharma,9876543211
-Block A,0,002,Suresh Narayanan,9876543212,,
-Block A,1,101,Priya Menon,9876543213,Arun Menon,9876543214
-Block A,1,102,Fatima Khan,+91 98765 43215,,
-Block B,G,G01,Joseph Mathew,9876543216,Mary Mathew,9876543217
+﻿building,floor,flat,resident1_name,resident1_phone,resident2_name,resident2_phone
+Block A,0,"=""001""",Rohit Sharma,"=""9876543210""",Neha Sharma,"=""9876543211"""
+Block A,0,"=""002""",Suresh Narayanan,"=""9876543212""",,
+Block A,1,"=""101""",Priya Menon,"=""9876543213""",Arun Menon,"=""9876543214"""
+Block A,1,"=""102""",Fatima Khan,"=""+91 98765 43215""",,
+Block B,G,"=""G01""",Joseph Mathew,"=""919876543216""",Mary Mathew,"=""919876543217"""
