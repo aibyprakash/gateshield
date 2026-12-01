@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.16 · 22.4 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 6acf8c7098ba66af13d2d5170821cd41135146e012a13fa40b51461940f26a85</p>
+    <div class="meta"><span>Version 1.0.17 · 22.4 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: c5af5d5efd82ba0332c85570c6c9ec4c880eabd2e2fa660f410834aaa87fe8c1</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -184,7 +184,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div>
     <h2>What you need</h2>
     <div class="toc" aria-label="Guide steps">
-      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a><a href="#s14">CSV import</a><a href="#s15">Web dashboard</a><a href="#s16">Logo &amp; photo</a><a href="#s17">FTP &amp; cable</a>
+      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a><a href="#s14">CSV import</a><a href="#s15">Web dashboard</a><a href="#s16">Logo &amp; photo</a><a href="#s17">FTP &amp; cable</a><a href="#s18">Wi-Fi &amp; updates</a>
     </div>
   </div>
   <ul>
@@ -234,7 +234,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 adb install gateshield.apk
 adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><button class="copy" type="button">Copy</button></div>
       <p>The last line must print <code>Success: Device owner set to package com.gatecall.intercom</code>. If it says there are accounts on the device, see <a href="#help">Help</a>.</p>
-      <p>Updating an existing gate phone? Just run <code>adb install -r gateshield.apk</code>. Settings, flats and the visitor log are kept.</p>
+      <p>Updating an existing gate phone? From 1.0.17 GateShield updates itself (<a href="#s18">step 18</a>). For older versions run <code>adb install -r gateshield.apk</code>. Settings, flats and the visitor log are kept.</p>
     </div>
     <div class="note">Device owner is what lets GateShield block home, recents and settings, start on boot and re-lock after every restart. Without it Android only offers screen pinning, which anyone can exit.</div>
   </article>
@@ -445,7 +445,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>On any computer on the <strong>same Wi-Fi</strong>, type that address in Chrome, Edge or Firefox.</li>
         <li>Log in: user <code>admin</code>, password = your <strong>admin PIN</strong>. Wrong PINs count towards the same lockout as on the phone; the starting PIN 1234 is refused, so change it first (step 5).</li>
       </ol>
-      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
+      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks, updates), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Files</strong> (send any file to the phone from the browser, download or delete files, import a CSV or set a picture with one click), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
       <p>The dashboard stays on, also after a restart, until you switch it off. Call mode, the PIN, backups and the device lock are changed only on the phone.</p>
     </div>
     <div class="shots">
@@ -476,7 +476,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
     <div>
       <span class="num">17</span>
       <h3>Share folder: Wi-Fi FTP and USB cable</h3>
-      <p>The gate phone has a <strong>Share</strong> folder for CSV files and pictures. Files you put there are listed in Admin › Import &amp; sharing: tap a CSV to import it, or a picture to use it as logo or building photo.</p>
+      <p>The gate phone has a <strong>Share</strong> folder for CSV files and pictures. The easiest way to fill it is the browser: web dashboard › <strong>Files</strong> › Upload (<a href="#s15">step 15</a>). Files you put there are listed in Admin › Import &amp; sharing: tap a CSV to import it, or a picture to use it as logo or building photo.</p>
       <p><strong>Over Wi-Fi (FTP):</strong></p>
       <ol>
         <li>Admin › Import &amp; sharing › switch on <strong>Share folder over Wi-Fi (FTP)</strong>. The phone shows an address like <code>ftp://192.168.1.23:2121</code>, the user <code>gate</code> and a new 6-digit password.</li>
@@ -495,6 +495,24 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <figure><div class="phone"><img src="img/share.jpg" alt="Import and sharing screen: web dashboard address, FTP switch, USB cable steps" loading="lazy" width="450" height="1000"></div><figcaption>Import &amp; sharing</figcaption></figure>
     </div>
     <div class="note">The web dashboard and FTP work only on the local Wi-Fi, without encryption, like a router's settings page. Use them on the society's own Wi-Fi, not public Wi-Fi, and switch them off when you're done.</div>
+  </article>
+
+  <article class="step" id="s18">
+    <div>
+      <span class="num">18</span>
+      <h3>Wi-Fi and updates, inside the app</h3>
+      <p><strong>Wi-Fi:</strong> Admin › <strong>Wi-Fi &amp; updates</strong> shows whether the phone is on Wi-Fi and its address. <strong>Choose Wi-Fi network</strong> opens Android's Wi-Fi list inside the gate lock: tap your network, type its password, tap <strong>Done</strong>. The gate locks again when you come back.</p>
+      <p><strong>Updates:</strong> GateShield checks for a new version when it starts and every 6 hours. When one is out, the Admin page shows <strong>"Update available"</strong> at the top, and the web dashboard's Status says so too. The watchman is never disturbed.</p>
+      <ol>
+        <li>Admin › Wi-Fi &amp; updates › <strong>Enter key</strong>: paste the key from your private download link (the part after <code>key=</code>). It is stored encrypted; you enter it once.</li>
+        <li>Tap <strong>Install update</strong>. GateShield downloads it, checks its SHA-256, installs it without questions (it is the device owner) and restarts, still locked. Residents, settings and the visitor log are kept.</li>
+        <li><strong>Check for updates now</strong> checks straight away.</li>
+      </ol>
+      <p>Only an APK signed like the installed app, with the published checksum, can be installed this way.</p>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/wifi.jpg" alt="Android Wi-Fi list opened from GateShield, with Done" loading="lazy" width="450" height="1000"></div><figcaption>Choose Wi-Fi network</figcaption></figure>
+    </div>
   </article>
 </div></main>
 
@@ -634,9 +652,10 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
           <tr><td><strong>Device owner</strong><br>device admin</td><td>Kiosk lock, start on boot, block home, recents, settings and the status bar, re-lock after restart.</td><td>Once, by the <code>adb</code> command</td></tr>
           <tr><td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td><td>Open the gate screen and re-lock after every restart.</td><td>At install</td></tr>
           <tr><td><strong>Network status</strong><br><code>ACCESS_NETWORK_STATE</code></td><td>Show Wi-Fi, Mobile or Offline in the app's top status strip, since Android's own status bar is hidden while locked. Time, date, SIM signal and battery need no permission.</td><td>At install</td></tr>
+          <tr><td><strong>Install updates</strong><br><code>REQUEST_INSTALL_PACKAGES</code></td><td>Install a newer GateShield from inside the app when the admin taps Install update.</td><td>Silently as device owner, otherwise Android asks</td></tr>
           <tr><td><strong>Alarms</strong><br><code>USE_EXACT_ALARM</code></td><td>Ring the watchman's alarms at the exact minute set, even when the phone is idle.</td><td>At install</td></tr>
           <tr><td><strong>Vibration</strong><br><code>VIBRATE</code></td><td>Vibrate while an alarm rings.</td><td>At install</td></tr>
-          <tr><td><strong>Internet</strong><br><code>INTERNET</code></td><td>For the network masking modes (Twilio or your own server), and for the web dashboard and Wi-Fi FTP on the local network when the admin switches them on. Direct SIM mode works offline.</td><td>At install</td></tr>
+          <tr><td><strong>Internet</strong><br><code>INTERNET</code></td><td>For the network masking modes (Twilio or your own server), the web dashboard and Wi-Fi FTP on the local network when the admin switches them on, and the update check. Direct SIM mode works offline.</td><td>At install</td></tr>
         </tbody>
       </table>
     </div>
@@ -681,7 +700,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.16</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.17</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
