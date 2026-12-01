@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "notes": "Choose a Wi-Fi network from Admin, in-app updates, and a Files tab in the web dashboard to send files from a browser.",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "notes": "A clean sample CSV is always in the Share folder, and residents and visitor-log exports are made fresh every time you download them (web dashboard, FTP, or Save to Downloads on the phone).",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "c5af5d5efd82ba0332c85570c6c9ec4c880eabd2e2fa660f410834aaa87fe8c1",
+  "sha256": "b227ad2bc4c1a6b5fc9bac1abfde5b9ec680a84c388ff62fcc7db19769bc0a18",
   "size": 22428211
 }

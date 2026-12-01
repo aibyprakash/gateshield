@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.17 · 22.4 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: c5af5d5efd82ba0332c85570c6c9ec4c880eabd2e2fa660f410834aaa87fe8c1</p>
+    <div class="meta"><span>Version 1.0.18 · 22.4 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: b227ad2bc4c1a6b5fc9bac1abfde5b9ec680a84c388ff62fcc7db19769bc0a18</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -415,13 +415,14 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <span class="num">14</span>
       <h3>Add residents from a spreadsheet (CSV)</h3>
       <ol>
-        <li>Download the sample: <a href="gateshield-residents-sample.csv" download><strong>gateshield-residents-sample.csv</strong></a> (also in the web dashboard, or Admin › Import &amp; sharing › <strong>Sample CSV</strong>).</li>
+        <li>Download the sample: <a href="gateshield-residents-sample.csv" download><strong>gateshield-residents-sample.csv</strong></a> . A clean copy is <strong>always</strong> in the phone's Share folder, in the web dashboard (Files › Always fresh downloads) and in FTP; on the phone, Admin › Import &amp; sharing › <strong>Sample CSV</strong> saves one to Downloads.</li>
         <li>Open it in Excel or Google Sheets. <strong>One row per flat</strong>: <code>building, floor, flat, resident1_name, resident1_phone, resident2_name, resident2_phone</code>. Leave resident 2 empty if there is only one. Floor 0 can be written 0 or G.</li>
         <li>In Excel, format the <strong>flat</strong> column as <strong>Text</strong> before typing, so 001 stays 001. Save as <strong>CSV</strong>.</li>
         <li>Import it in one of three ways: the <a href="#s15">web dashboard</a> (Residents › Check file), Admin › Import &amp; sharing › <strong>Import CSV from this phone</strong>, or copy it into the <a href="#s17">Share folder</a> and tap it there.</li>
         <li>GateShield first shows a check: new buildings, floors and flats, residents to add or update, and any problem rows (for example a missing phone number). Tap <strong>Import</strong>.</li>
       </ol>
-      <p>Import <strong>adds and updates, it never deletes</strong>. Importing the same file again changes nothing. Buildings, floors and flats that don't exist yet are created. <strong>Export residents</strong> gives the same format back, so you can edit and re-import (it contains phone numbers: keep it safe).</p>
+      <p>Import <strong>adds and updates, it never deletes</strong>. Importing the same file again changes nothing. Buildings, floors and flats that don't exist yet are created. <strong>gateshield-residents-export.csv</strong> gives all your current flats and residents in the same format, made fresh at the moment you download it (web dashboard › Files, FTP, or Admin › Import &amp; sharing › <strong>Export residents</strong> to Downloads). Edit it and import it back. <strong>gateshield-visitors-export.csv</strong> does the same for the visitor log. Exports contain phone numbers: keep them safe; they are never stored on the phone as plain files.</p>
+      <p>If you upload a file with the same name as the sample or an export, GateShield keeps it under a dated name (for example <code>gateshield-residents-20261202-0911.csv</code>), so your edits are never overwritten and the sample stays clean.</p>
     </div>
     <div class="scroll">
       <table class="modes">
@@ -445,7 +446,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>On any computer on the <strong>same Wi-Fi</strong>, type that address in Chrome, Edge or Firefox.</li>
         <li>Log in: user <code>admin</code>, password = your <strong>admin PIN</strong>. Wrong PINs count towards the same lockout as on the phone; the starting PIN 1234 is refused, so change it first (step 5).</li>
       </ol>
-      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks, updates), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Files</strong> (send any file to the phone from the browser, download or delete files, import a CSV or set a picture with one click), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
+      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks, updates), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Files</strong> (always-fresh sample, residents export and visitor-log export; send any file to the phone from the browser, download or delete files, import a CSV or set a picture with one click), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
       <p>The dashboard stays on, also after a restart, until you switch it off. Call mode, the PIN, backups and the device lock are changed only on the phone.</p>
     </div>
     <div class="shots">
@@ -481,6 +482,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <ol>
         <li>Admin › Import &amp; sharing › switch on <strong>Share folder over Wi-Fi (FTP)</strong>. The phone shows an address like <code>ftp://192.168.1.23:2121</code>, the user <code>gate</code> and a new 6-digit password.</li>
         <li>On a Windows PC on the same Wi-Fi, type the address in the <strong>File Explorer</strong> address bar and press Enter, then enter the user and password. Drag files in or out.</li>
+        <li>The folder always shows the clean sample and two read-only live exports (residents, visitor log) made when you copy them.</li>
         <li>FTP switches off by itself after 30 minutes and when you leave admin.</li>
       </ol>
       <p><strong>By USB cable:</strong></p>
@@ -700,7 +702,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.17</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.18</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
