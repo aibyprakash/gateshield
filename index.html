@@ -76,6 +76,8 @@ nav a.l:hover{opacity:1;text-decoration:underline}
 .shots figure{margin:0;flex:0 0 min(190px,46%);scroll-snap-align:start}
 .shots .phone{border-width:5px;border-radius:20px;box-shadow:none}
 figcaption{font-size:13.5px;color:var(--soft);margin-top:8px;line-height:1.35}
+.shots figure.web{flex:0 0 min(430px,92%)}
+.web img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block}
 .cmd{position:relative;background:var(--codebg);color:#d9f1ff;border-radius:12px;margin:10px 0 14px}
 .cmd pre{margin:0;padding:14px 92px 14px 16px;overflow-x:auto;font:14px/1.6 ui-monospace,Consolas,monospace}
 .copy{position:absolute;top:8px;right:8px;min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #3d6a86;background:#123d57;color:#fff;font:600 14px "Hanken Grotesk",sans-serif;cursor:pointer}
@@ -143,7 +145,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <header class="band hero" id="top"><div class="wrap">
   <div id="download">
     <h1>Gate<b>Shield</b> for the security gate phone</h1>
-    <p class="lead">The watchman taps a floor, a flat and Resident 1 or 2, then calls. The resident's number never appears on the gate phone, and the phone stays locked to this app, even after a restart.</p>
+    <p class="lead">The watchman taps a floor, a flat and the resident's name, then calls. The resident's number never appears on the gate phone, and the phone stays locked to this app, even after a restart. Set it up from the phone or from any computer's browser.</p>
     <div class="dl">
       <a class="btn main" href="https://cobblewave.com/#contact">
         <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/></svg>
@@ -151,12 +153,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.15 · 22.1 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: cd6683469b07263be429a31f187a6a7df073c3718d9f1e79e9fbda40717d64a4</p>
+    <div class="meta"><span>Version 1.0.16 · 22.4 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 6acf8c7098ba66af13d2d5170821cd41135146e012a13fa40b51461940f26a85</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
-    <div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen showing floors G and 1 to 9 as big coloured tiles in two rows" width="450" height="1000"></div>
-    <div class="phone"><img src="img/masked-call.jpg" alt="Call screen showing Flat 101 · Resident 1 with no phone number" width="450" height="1000"></div>
+    <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
+    <div class="phone"><img src="img/call-connected.jpg" alt="Calling screen: animated rings around the resident, Calling…, flat 001, Neha Sharma, End Call" width="450" height="1000"></div>
   </div>
 </div></header>
 
@@ -164,7 +166,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div>
     <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4FC3F7" d="M20 15.4c-1.2 0-2.4-.2-3.5-.6-.4-.1-.7 0-1 .2l-1.6 2c-2.8-1.4-5.5-3.9-6.9-6.8l2-1.7c.3-.3.3-.7.2-1-.4-1.1-.6-2.3-.6-3.5 0-.6-.4-1-1-1H4.2C3.6 3 3 3.2 3 4c0 9.3 7.7 17 17 17 .7 0 1-.6 1-1.2v-3.4c0-.6-.4-1-1-1z"/></svg></div>
     <h3>Masked calls</h3>
-    <p>The call screen shows "Flat 302 · Resident 1", never the number. Use the gate SIM directly, or a network bridge (Twilio or your own server) so both sides see only a virtual number.</p>
+    <p>The call screen shows the flat and the resident's name, with Calling, Ringing and Connected, never the number. Use the gate SIM directly, or a network bridge (Twilio or your own server) so both sides see only a virtual number.</p>
   </div>
   <div>
     <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4FC3F7" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm0 6a2 2 0 0 1 2 2v1h1v5H9v-5h1v-1a2 2 0 0 1 2-2zm0 1.5a.5.5 0 0 0-.5.5v1h1v-1a.5.5 0 0 0-.5-.5z"/></svg></div>
@@ -182,14 +184,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div>
     <h2>What you need</h2>
     <div class="toc" aria-label="Guide steps">
-      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a>
+      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a><a href="#s14">CSV import</a><a href="#s15">Web dashboard</a><a href="#s16">Logo &amp; photo</a><a href="#s17">FTP &amp; cable</a>
     </div>
   </div>
   <ul>
     <li>An Android phone for the gate, <strong>Android 9 or newer</strong>, with a SIM that can make calls. It will be factory reset.</li>
     <li>A Windows, Mac or Linux computer with <strong>adb</strong>, from Google's free <a href="https://developer.android.com/tools/releases/platform-tools">SDK Platform-Tools</a>.</li>
     <li>A USB cable for the phone.</li>
-    <li>About 20 minutes, plus the list of flats and residents' mobile numbers.</li>
+    <li>About 20 minutes, plus the list of flats and residents' mobile numbers (a spreadsheet works: <a href="#s14">import it as CSV</a>).</li>
   </ul>
 </div></section>
 
@@ -257,7 +259,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>Tap the name at the top of the gate screen ("Main Gate" until you change it) <strong>7 times quickly</strong>. There is no visible admin button, so the watchman won't find it.</li>
         <li>Enter the starting PIN <code>1234</code>. The login also shows who built the app: cobblewave.</li>
         <li>GateShield makes you choose a new 4 to 8 digit PIN. 1234 is not accepted again.</li>
-        <li>At the top of the Admin menu, <strong>Name on top of gate screen</strong>: tap <strong>Edit</strong> to type your apartment or building name (for example "Sunrise Apartments"), or tap one of your building names to use it. It shows centred and bold at the top of the gate screen.</li>
+        <li>At the top of the Admin menu, <strong>Name on top of gate screen</strong>: tap <strong>Edit</strong> to type your apartment or building name (for example "Sunrise Apartments"), or tap one of your building names to use it. It shows centred and bold at the top of the gate screen. To show your apartment's <strong>logo</strong> and a <strong>photo of the building</strong> instead, see <a href="#s16">step 16</a>.</li>
       </ol>
     </div>
     <div class="shots">
@@ -306,9 +308,9 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <h3>Add flats and residents</h3>
       <ol>
         <li>Tap a floor, then <strong>Add several</strong>: first flat number (it suggests 101 for floor 1) and how many.</li>
-        <li>Tap a flat and <strong>Add resident</strong>: name and mobile number. Up to 2 residents per flat, shown to the watchman only as Resident 1 and Resident 2.</li>
+        <li>Tap a flat and <strong>Add resident</strong>: name and mobile number. Up to 2 residents per flat. The watchman sees the <strong>name</strong> on a big green (1) or orange (2) button, never the number.</li>
       </ol>
-      <p>Only the admin ever sees the numbers.</p>
+      <p>Only the admin ever sees the numbers. Many flats? Fill a spreadsheet and <a href="#s14">import it as CSV</a>, or add them from a computer with the <a href="#s15">web dashboard</a>.</p>
     </div>
     <div class="shots">
       <figure><div class="phone"><img src="img/add-flats.jpg" alt="Add several flats dialog" loading="lazy" width="450" height="1000"></div><figcaption>Add several flats</figcaption></figure>
@@ -321,7 +323,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
     <div>
       <span class="num">9</span>
       <h3>Choose how calls are made</h3>
-      <p>Admin › <strong>Calling &amp; masking</strong>. Pick one mode and save. Here you can also rename the gate, choose whether the watchman sees residents' names, and switch on <strong>Ask for visitor details on the call screen</strong> (off by default).</p>
+      <p>Admin › <strong>Calling &amp; masking</strong>. Pick one mode and save. Here you can also rename the gate, choose whether the watchman sees residents' names (<strong>on by default</strong>; the number is never shown), and switch on <strong>Ask for visitor details on the call screen</strong> (off by default).</p>
     </div>
     <div class="scroll">
       <table class="modes">
@@ -340,23 +342,23 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <span class="num">10</span>
       <h3>Daily use by the watchman</h3>
       <ol>
-        <li>Floors 0–9 are big coloured numbers in <strong>two rows</strong> at the top. Tap the <strong>floor</strong>: its flats appear right below on the same page. Tap another floor and the flats change. Each floor keeps its own colour (Google blue, red, yellow, green).</li>
-        <li>Tap the <strong>flat</strong>. Each flat shows one person symbol per resident; a faded flat has no resident.</li>
-        <li>The flat is shown big at the top in its floor's colour, so the right one is called. Below it are two big boxes side by side: <strong>green 1 CALL</strong> for Resident 1 and <strong>blue 2 CALL</strong> for Resident 2. Made for watchmen who are older or cannot read well: numbers, colours and symbols, no reading needed.</li>
-        <li>If the admin switched on visitor details, tap <strong>Add</strong> (or <strong>Edit</strong>) to enter name, mobile, purpose, vehicle and persons, then <strong>Done</strong>. A one-line summary stays on screen.</li>
-        <li>Tap box <strong>1</strong> or <strong>2</strong>. The call screen shows only the flat and resident.</li>
-        <li>When the call ends, a pop-up asks <strong>"Did the resident allow the visitor?"</strong>: tap the big <strong>green ✓ Allowed</strong>, <strong>red ✗ Not allowed</strong> or <strong>grey ☎ No answer</strong>. Colours and symbols make it clear without reading. The visit is saved to the Visitor log.</li>
-        <li>The <strong>Visitor log</strong> shows each visit with the same big green ✓ / red ✗ / grey ☎ circle and the flat number. Tap a visit to change the answer later, for example when a resident calls back.</li>
-        <li>The strip at the top shows the time, date, SIM signal, network and battery. <strong>Double-tap it to lock the screen</strong>: it goes dark with a big clock. <strong>Double-tap anywhere to wake.</strong> Calls and alarms wake it automatically. It also locks by itself after 3 minutes without a touch (admin can change this in Device &amp; lock: Off, 1, 3, 5 or 10 minutes).</li>
-        <li>The <strong>Visitor log</strong> button is always at the bottom. <strong>Notes</strong> (shift handover notes), <strong>Alarm</strong> (with Snooze and Stop) and <strong>Calculator</strong> are <strong>off by default</strong> to keep the screen simple; the admin turns each on under <strong>Admin → Watchman tools on the gate screen</strong>. Other apps stay blocked, so these are built in.</li>
+        <li>The top shows the apartment's <strong>logo</strong> (or name) over a photo of the building. Below it, <strong>FLOOR</strong>: floors 0–9 as big glossy coloured numbers in <strong>two rows</strong>. Tap the floor: under <strong>FLAT NUMBER</strong> its flats appear right below, each with a house symbol. Tap another floor and the flats change. A faded flat has no resident.</li>
+        <li>Tap the <strong>flat</strong>. A big blue card shows FLAT and its number, the floor and building, and a person symbol for each resident.</li>
+        <li>Under it is one wide button per resident: <strong>green 1</strong> and <strong>orange 2</strong>, each with the resident's <strong>name</strong> and a round phone button. Big <strong>← Back</strong> at the top. Made for watchmen who are older or cannot read well: numbers, colours and symbols.</li>
+        <li>If the admin switched on visitor details, tap <strong>Add</strong> to enter name, mobile, purpose, vehicle and persons, then <strong>Done</strong>.</li>
+        <li>Tap the resident. The call screen shows a person in a circle with <strong>rings moving out</strong> while it calls: <strong>Calling…</strong>, then <strong>Ringing…</strong>, then <strong>Connected 00:12</strong> with a green ring and a timer. The flat number is huge and the name is under it; the number is never shown. <strong>Speaker</strong> and <strong>Mute</strong> buttons, and a big red <strong>End Call</strong>.</li>
+        <li>When the call ends, a pop-up asks <strong>"Did the resident allow the visitor?"</strong>: tap the big <strong>green ✓ Allowed</strong>, <strong>red ✗ Not allowed</strong> or <strong>grey ☎ No answer</strong>. The visit is saved to the Visitor log.</li>
+        <li>The <strong>Visitor log</strong> shows each visit with a big green ✓ / red ✗ / grey ☎ circle and the flat number. Tap a visit to change the answer later.</li>
+        <li>The strip at the top shows the time, date, SIM signal, network and battery. <strong>Double-tap it to lock the screen</strong>: it goes dark with a big clock. <strong>Double-tap anywhere to wake.</strong> Calls and alarms wake it automatically. It also locks by itself after 3 minutes without a touch (Device &amp; lock: Off, 1, 3, 5 or 10 minutes).</li>
+        <li>The <strong>Visitor log</strong> button is always at the bottom. <strong>Notes</strong>, <strong>Alarm</strong> and <strong>Calculator</strong> are <strong>off by default</strong>; the admin turns each on under <strong>Admin → Watchman tools on the gate screen</strong> (or in the web dashboard's Settings).</li>
       </ol>
+      <p>"Ringing…": Android reports the same state while the call is dialling and while the resident's phone rings, so GateShield shows "Calling…" for the first seconds, then "Ringing…" until the resident answers.</p>
     </div>
     <div class="shots">
-      <figure><div class="phone"><img src="img/gate-floors.jpg" alt="Floors 0 to 9 in two rows of coloured tiles" loading="lazy" width="450" height="1000"></div><figcaption>Floors 0–9 in two rows</figcaption></figure>
-      <figure><div class="phone"><img src="img/gate-flats.jpg" alt="Floor 6 chosen, its flats shown below on the same page" loading="lazy" width="450" height="1000"></div><figcaption>Tap floor: flats below</figcaption></figure>
-      <figure><div class="phone"><img src="img/call-screen.jpg" alt="Flat 102 shown big with green box 1 CALL and blue box 2 CALL side by side" loading="lazy" width="450" height="1000"></div><figcaption>Call boxes 1 and 2 side by side</figcaption></figure>
-      <figure><div class="phone"><img src="img/call-visitor.jpg" alt="Visitor details card with Edit button above the call buttons" loading="lazy" width="450" height="1000"></div><figcaption>With visitor details on</figcaption></figure>
-      <figure><div class="phone"><img src="img/masked-call.jpg" alt="Masked call screen" loading="lazy" width="450" height="1000"></div><figcaption>Masked call: no number</figcaption></figure>
+      <figure><div class="phone"><img src="img/gate-floors.jpg" alt="Gate screen: logo, tagline and floors 0 to 9 in two rows of glossy tiles" loading="lazy" width="450" height="1000"></div><figcaption>Logo, then floors 0–9</figcaption></figure>
+      <figure><div class="phone"><img src="img/gate-flats.jpg" alt="Floor G chosen, flats 001 to 008 with house symbols below" loading="lazy" width="450" height="1000"></div><figcaption>Tap floor: flats below</figcaption></figure>
+      <figure><div class="phone"><img src="img/call-screen.jpg" alt="Flat 001 card, green button Rohit Sharma and orange button Neha Sharma" loading="lazy" width="450" height="1000"></div><figcaption>Resident names, tap to call</figcaption></figure>
+      <figure><div class="phone"><img src="img/call-connected.jpg" alt="Calling screen with moving rings, Calling…, flat 001 and Neha Sharma" loading="lazy" width="450" height="1000"></div><figcaption>Calling… with moving rings</figcaption></figure>
       <figure><div class="phone"><img src="img/answer.jpg" alt="Pop-up after the call: Allowed, Not allowed, No answer" loading="lazy" width="450" height="1000"></div><figcaption>Pop-up after the call</figcaption></figure>
       <figure><div class="phone"><img src="img/visitor-log.jpg" alt="Visitor log with green tick, red cross and grey phone circles" loading="lazy" width="450" height="1000"></div><figcaption>Visitor log: ✓ allowed, ✗ not allowed</figcaption></figure>
     </div>
@@ -366,10 +368,10 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
     <div>
       <span class="num">11</span>
       <h3>When a resident calls the gate</h3>
-      <p>Calls from a saved resident show the same masked name, for example "Flat 101 · Resident 2". The watchman answers with the green button. Callers who aren't residents are shown with their number.</p>
+      <p>Calls from a saved resident show <strong>Incoming call…</strong> with the ringing animation, the flat number and the resident's name, never the number. The watchman taps the green <strong>Answer</strong> (or red <strong>Decline</strong>). Callers who aren't residents are shown with their number.</p>
     </div>
     <div class="shots">
-      <figure><div class="phone"><img src="img/incoming.jpg" alt="Incoming call from Flat 101 Resident 2" loading="lazy" width="450" height="1000"></div><figcaption>Incoming, also masked</figcaption></figure>
+      <figure><div class="phone"><img src="img/incoming.jpg" alt="Incoming call from flat 003, Priya Menon, with Answer and Decline" loading="lazy" width="450" height="1000"></div><figcaption>Incoming: flat and name</figcaption></figure>
     </div>
   </article>
 
@@ -381,6 +383,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>Admin › Device &amp; lock › <strong>Open device</strong> and confirm. The lock is released and the phone works normally.</li>
         <li>When you're done, open GateShield and tap <strong>Lock now</strong>, or just restart the phone. It always comes back locked.</li>
       </ol>
+      <p><strong>Web browser:</strong> Firefox is the one browser for the admin. Device &amp; lock › <strong>Open Firefox</strong> opens it inside the gate lock; the gate screen locks again when you come back. With device owner, GateShield makes Firefox the default browser automatically. If Firefox isn't installed, <strong>Install Firefox</strong> opens its Play Store page (needs a Google account), or install it from a computer: download the Firefox APK from mozilla.org and run <code>adb install firefox.apk</code>.</p>
       <p>To remove GateShield: Device &amp; lock › <strong>Remove device owner</strong>, then uninstall it like any app.</p>
     </div>
     <div class="shots">
@@ -398,13 +401,100 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>Tap <strong>Choose where to save</strong>. Android's file picker opens (the gate stays locked), with Downloads selected. Tap <strong>Save</strong>.</li>
         <li>Copy the <code>.gsb</code> file to a PC, pen drive or Google Drive. A backup kept only on the gate phone is lost with the phone.</li>
       </ol>
-      <p>The backup holds buildings, floors, flats, residents and their numbers, the visitor log, notes, alarms and settings, encrypted with AES-256. The admin PIN is not included.</p>
+      <p>The backup holds buildings, floors, flats, residents and their numbers, the visitor log, notes, alarms, settings, and the logo and building photo, encrypted with AES-256. The admin PIN is not included.</p>
       <p><strong>Restore</strong> (same phone, or a new one set up with steps 1–6): <strong>Restore from a backup</strong> › pick the file › enter its password › check the summary › <strong>Restore</strong>. Everything on the phone is replaced in one go: if anything fails, nothing changes.</p>
     </div>
     <div class="shots">
       <figure><div class="phone"><img src="img/backup.jpg" alt="Backup and restore screen with Back up now and Restore from a backup" loading="lazy" width="450" height="1000"></div><figcaption>Backup &amp; restore</figcaption></figure>
       <figure><div class="phone"><img src="img/restore-confirm.jpg" alt="Restore confirmation listing buildings, floors, flats and residents in the backup" loading="lazy" width="450" height="1000"></div><figcaption>Check, then Restore</figcaption></figure>
     </div>
+  </article>
+
+  <article class="step" id="s14">
+    <div>
+      <span class="num">14</span>
+      <h3>Add residents from a spreadsheet (CSV)</h3>
+      <ol>
+        <li>Download the sample: <a href="gateshield-residents-sample.csv" download><strong>gateshield-residents-sample.csv</strong></a> (also in the web dashboard, or Admin › Import &amp; sharing › <strong>Sample CSV</strong>).</li>
+        <li>Open it in Excel or Google Sheets. <strong>One row per flat</strong>: <code>building, floor, flat, resident1_name, resident1_phone, resident2_name, resident2_phone</code>. Leave resident 2 empty if there is only one. Floor 0 can be written 0 or G.</li>
+        <li>In Excel, format the <strong>flat</strong> column as <strong>Text</strong> before typing, so 001 stays 001. Save as <strong>CSV</strong>.</li>
+        <li>Import it in one of three ways: the <a href="#s15">web dashboard</a> (Residents › Check file), Admin › Import &amp; sharing › <strong>Import CSV from this phone</strong>, or copy it into the <a href="#s17">Share folder</a> and tap it there.</li>
+        <li>GateShield first shows a check: new buildings, floors and flats, residents to add or update, and any problem rows (for example a missing phone number). Tap <strong>Import</strong>.</li>
+      </ol>
+      <p>Import <strong>adds and updates, it never deletes</strong>. Importing the same file again changes nothing. Buildings, floors and flats that don't exist yet are created. <strong>Export residents</strong> gives the same format back, so you can edit and re-import (it contains phone numbers: keep it safe).</p>
+    </div>
+    <div class="scroll">
+      <table class="modes">
+        <thead><tr><th>building</th><th>floor</th><th>flat</th><th>resident1_name</th><th>resident1_phone</th><th>resident2_name</th><th>resident2_phone</th></tr></thead>
+        <tbody>
+          <tr><td>Block A</td><td>0</td><td>001</td><td>Rohit Sharma</td><td>9876543210</td><td>Neha Sharma</td><td>9876543211</td></tr>
+          <tr><td>Block A</td><td>0</td><td>002</td><td>Suresh Narayanan</td><td>9876543212</td><td></td><td></td></tr>
+          <tr><td>Block A</td><td>1</td><td>101</td><td>Priya Menon</td><td>9876543213</td><td>Arun Menon</td><td>9876543214</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <article class="step" id="s15">
+    <div>
+      <span class="num">15</span>
+      <h3>Web dashboard: set up from a computer, like a router</h3>
+      <ol>
+        <li>Connect the gate phone to the society's Wi-Fi.</li>
+        <li>Admin › <strong>Import &amp; sharing</strong> › switch on <strong>Web dashboard</strong>. The phone shows its address, for example <code>http://192.168.1.23:8080</code>.</li>
+        <li>On any computer on the <strong>same Wi-Fi</strong>, type that address in Chrome, Edge or Firefox.</li>
+        <li>Log in: user <code>admin</code>, password = your <strong>admin PIN</strong>. Wrong PINs count towards the same lockout as on the phone; the starting PIN 1234 is refused, so change it first (step 5).</li>
+      </ol>
+      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
+      <p>The dashboard stays on, also after a restart, until you switch it off. Call mode, the PIN, backups and the device lock are changed only on the phone.</p>
+    </div>
+    <div class="shots">
+      <figure class="web"><img src="img/web-login.jpg" alt="Dashboard login: user admin and admin PIN" loading="lazy" width="800" height="573"><figcaption>Log in with the admin PIN</figcaption></figure>
+      <figure class="web"><img src="img/web-status.jpg" alt="Dashboard status page with counts and checks" loading="lazy" width="800" height="573"><figcaption>Status</figcaption></figure>
+      <figure class="web"><img src="img/web-residents.jpg" alt="Residents page: add a resident, import CSV, list of residents" loading="lazy" width="800" height="581"><figcaption>Residents and CSV import</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step" id="s16">
+    <div>
+      <span class="num">16</span>
+      <h3>Your logo and building photo</h3>
+      <ol>
+        <li>On the phone: Admin › <strong>Logo &amp; pictures</strong> › <strong>Choose picture</strong> for the <strong>Logo</strong> and for the <strong>Building photo</strong>. Or in the web dashboard: <strong>Appearance</strong> › Upload.</li>
+        <li>The logo shows on top of the gate screen instead of the name (a PNG with a clear background looks best). The photo shows behind the gate, flat and call screens, faded into blue so the buttons stay easy to read. An upright photo fits best.</li>
+        <li>Add a <strong>tagline</strong> under it if you like, for example "A Home for Everyone".</li>
+      </ol>
+      <p>Pictures are made smaller automatically and are kept in backups. Without a photo, the screens use a sky-blue background.</p>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/branding.jpg" alt="Logo and pictures screen with a preview, Change and Remove buttons" loading="lazy" width="450" height="1000"></div><figcaption>Logo &amp; pictures on the phone</figcaption></figure>
+      <figure class="web"><img src="img/web-appearance.jpg" alt="Dashboard appearance page with name, tagline, logo and building photo" loading="lazy" width="800" height="581"><figcaption>Appearance in the web dashboard</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="step" id="s17">
+    <div>
+      <span class="num">17</span>
+      <h3>Share folder: Wi-Fi FTP and USB cable</h3>
+      <p>The gate phone has a <strong>Share</strong> folder for CSV files and pictures. Files you put there are listed in Admin › Import &amp; sharing: tap a CSV to import it, or a picture to use it as logo or building photo.</p>
+      <p><strong>Over Wi-Fi (FTP):</strong></p>
+      <ol>
+        <li>Admin › Import &amp; sharing › switch on <strong>Share folder over Wi-Fi (FTP)</strong>. The phone shows an address like <code>ftp://192.168.1.23:2121</code>, the user <code>gate</code> and a new 6-digit password.</li>
+        <li>On a Windows PC on the same Wi-Fi, type the address in the <strong>File Explorer</strong> address bar and press Enter, then enter the user and password. Drag files in or out.</li>
+        <li>FTP switches off by itself after 30 minutes and when you leave admin.</li>
+      </ol>
+      <p><strong>By USB cable:</strong></p>
+      <ol>
+        <li>Connect the phone to the computer. Admin › Import &amp; sharing › <strong>Turn on USB file transfer</strong>, pull down from the top of the screen, tap the <strong>USB</strong> notification and choose <strong>File transfer</strong>. The lock comes back when you leave that screen.</li>
+        <li>On the computer open: this phone › Internal storage › Android › data › com.gatecall.intercom › files › <strong>Share</strong>, and copy files there.</li>
+        <li>Or with adb (as in step 3):</li>
+      </ol>
+      <div class="cmd"><pre>adb push residents.csv /sdcard/Android/data/com.gatecall.intercom/files/Share/</pre><button class="copy" type="button">Copy</button></div>
+    </div>
+    <div class="shots">
+      <figure><div class="phone"><img src="img/share.jpg" alt="Import and sharing screen: web dashboard address, FTP switch, USB cable steps" loading="lazy" width="450" height="1000"></div><figcaption>Import &amp; sharing</figcaption></figure>
+    </div>
+    <div class="note">The web dashboard and FTP work only on the local Wi-Fi, without encryption, like a router's settings page. Use them on the society's own Wi-Fi, not public Wi-Fi, and switch them off when you're done.</div>
   </article>
 </div></main>
 
@@ -546,7 +636,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
           <tr><td><strong>Network status</strong><br><code>ACCESS_NETWORK_STATE</code></td><td>Show Wi-Fi, Mobile or Offline in the app's top status strip, since Android's own status bar is hidden while locked. Time, date, SIM signal and battery need no permission.</td><td>At install</td></tr>
           <tr><td><strong>Alarms</strong><br><code>USE_EXACT_ALARM</code></td><td>Ring the watchman's alarms at the exact minute set, even when the phone is idle.</td><td>At install</td></tr>
           <tr><td><strong>Vibration</strong><br><code>VIBRATE</code></td><td>Vibrate while an alarm rings.</td><td>At install</td></tr>
-          <tr><td><strong>Internet</strong><br><code>INTERNET</code></td><td>Only for the network masking modes (Twilio or your own server). Direct SIM mode works offline.</td><td>At install</td></tr>
+          <tr><td><strong>Internet</strong><br><code>INTERNET</code></td><td>For the network masking modes (Twilio or your own server), and for the web dashboard and Wi-Fi FTP on the local network when the admin switches them on. Direct SIM mode works offline.</td><td>At install</td></tr>
         </tbody>
       </table>
     </div>
@@ -564,10 +654,11 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
       <li><strong>PIN lockout:</strong> after 5 wrong admin PINs, login waits 30 seconds, doubling with each further wrong PIN (up to 15 minutes).</li>
       <li><strong>Admin closes itself</strong> when the screen locks (double-tap or idle), so nobody walks into an open admin session.</li>
       <li><strong>No screenshots</strong> or screen recording of admin screens.</li>
+      <li><strong>Web dashboard and FTP are off by default</strong>, local Wi-Fi only, and need the admin PIN or a fresh 6-digit FTP password. FTP reaches only the Share folder and stops by itself after 30 minutes.</li>
       <li>The watchman never sees a number; Android's own phone backup is switched off for GateShield.</li>
     </ul>
     <h3 style="margin-top:22px">Never used</h3>
-    <p>Contacts, call history, SMS, location, camera, microphone recording, photos and files, and Google accounts. There are no ads and no analytics. Buildings, residents and the visitor log are stored only on the gate phone. In a network mode, the resident's number goes only to the call service you choose, to connect the call.</p>
+    <p>Contacts, call history, SMS, location, camera, microphone recording, your photos and files (GateShield only opens a picture or CSV file the admin picks), and Google accounts. There are no ads and no analytics. Buildings, residents and the visitor log are stored only on the gate phone. In a network mode, the resident's number goes only to the call service you choose, to connect the call.</p>
   </div>
 </div></section>
 
@@ -590,7 +681,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.15</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.16</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
