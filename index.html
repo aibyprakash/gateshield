@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.20 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 19891da0912a28c6ae3aaa1f3729101f208e2ab4506e9be2133fe4e64a0dab0c</p>
+    <div class="meta"><span>Version 1.0.21 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: efba4f41abb22f1cd0119dc486612acbcd7f39f624185a5d45cb8c909df51ac5</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -532,6 +532,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li><strong>After it ends</strong>, updates stop. After a further 15 days, the gate screen shows a small "License expired · contact cobblewave" line.</li>
         <li><strong>Calls always keep working</strong>, even with an expired license.</li>
         <li>Setting the phone's clock back does not extend a license.</li>
+        <li>When a key is entered, and once a day, the phone checks in with cobblewave (device, app version, time, location; never residents' data). cobblewave can see which phones use each license and can revoke a misused key.</li>
       </ul>
       <p><strong>Buy or renew:</strong> <a href="https://cobblewave.com/gateshield/buy">cobblewave.com/gateshield/buy</a>: choose 1 year (₹10,000) or Lifetime (₹40,000) per gate phone, pay by UPI and enter the payment reference. Once cobblewave confirms the payment, your license key appears on your order page. Keep that page's link. Questions: <a href="https://cobblewave.com/#contact">contact cobblewave</a>.</p>
     </div>
@@ -674,6 +675,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
           <tr><td><strong>Device owner</strong><br>device admin</td><td>Kiosk lock, start on boot, block home, recents, settings and the status bar, re-lock after restart.</td><td>Once, by the <code>adb</code> command</td></tr>
           <tr><td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td><td>Open the gate screen and re-lock after every restart.</td><td>At install</td></tr>
           <tr><td><strong>Network status</strong><br><code>ACCESS_NETWORK_STATE</code></td><td>Show Wi-Fi, Mobile or Offline in the app's top status strip, since Android's own status bar is hidden while locked. Time, date, SIM signal and battery need no permission.</td><td>At install</td></tr>
+          <tr><td><strong>Location</strong><br><code>ACCESS_FINE_LOCATION</code></td><td>Sent with the license check-in, so cobblewave knows where each licensed gate phone is.</td><td>Automatically, by device owner (location is switched on)</td></tr>
           <tr><td><strong>Install updates</strong><br><code>REQUEST_INSTALL_PACKAGES</code></td><td>Install a newer GateShield from inside the app when the admin taps Install update.</td><td>Silently as device owner, otherwise Android asks</td></tr>
           <tr><td><strong>Alarms</strong><br><code>USE_EXACT_ALARM</code></td><td>Ring the watchman's alarms at the exact minute set, even when the phone is idle.</td><td>At install</td></tr>
           <tr><td><strong>Vibration</strong><br><code>VIBRATE</code></td><td>Vibrate while an alarm rings.</td><td>At install</td></tr>
@@ -695,11 +697,12 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
       <li><strong>PIN lockout:</strong> after 5 wrong admin PINs, login waits 30 seconds, doubling with each further wrong PIN (up to 15 minutes).</li>
       <li><strong>Admin closes itself</strong> when the screen locks (double-tap or idle), so nobody walks into an open admin session.</li>
       <li><strong>No screenshots</strong> or screen recording of admin screens.</li>
+      <li><strong>License check-in:</strong> when a license key is entered or changed, and once a day, the gate phone sends cobblewave the license ID, the phone model, Android and GateShield version, gate name, how many flats and residents, the date and time, and the phone's location. No resident names, numbers or visitor details are ever sent. cobblewave can revoke a misused license; calls keep working.</li>
       <li><strong>Web dashboard and FTP are off by default</strong>, local Wi-Fi only, and need the admin PIN or a fresh 6-digit FTP password. FTP reaches only the Share folder and stops by itself after 30 minutes.</li>
       <li>The watchman never sees a number; Android's own phone backup is switched off for GateShield.</li>
     </ul>
     <h3 style="margin-top:22px">Never used</h3>
-    <p>Contacts, call history, SMS, location, camera, microphone recording, your photos and files (GateShield only opens a picture or CSV file the admin picks), and Google accounts. There are no ads and no analytics. Buildings, residents and the visitor log are stored only on the gate phone. In a network mode, the resident's number goes only to the call service you choose, to connect the call.</p>
+    <p>Contacts, call history, SMS, camera, microphone recording, your photos and files (GateShield only opens a picture or CSV file the admin picks), and Google accounts. There are no ads and no analytics. Buildings, residents and the visitor log are stored only on the gate phone. In a network mode, the resident's number goes only to the call service you choose, to connect the call.</p>
   </div>
 </div></section>
 
@@ -722,7 +725,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.20</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.21</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>

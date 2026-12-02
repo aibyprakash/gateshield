@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.20",
-  "notes": "Calls from numbers that are not saved residents now show as Private number: the gate phone never shows a caller's number.",
+  "versionCode": 23,
+  "versionName": "1.0.21",
+  "notes": "License check-in: the gate phone reports its license, device, app version, time and location to cobblewave when a key is entered and once a day; cobblewave can revoke a misused license.",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "19891da0912a28c6ae3aaa1f3729101f208e2ab4506e9be2133fe4e64a0dab0c",
-  "size": 22477363
+  "sha256": "efba4f41abb22f1cd0119dc486612acbcd7f39f624185a5d45cb8c909df51ac5",
+  "size": 22493799
 }
