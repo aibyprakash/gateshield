@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.22",
-  "notes": "Speaker on while the call rings out, up to 5 numbers per flat, anti-theft alarm (siren, call and SMS to the admin if the phone leaves the gate), visitor log button off the home screen, version under Netscosystems, and updates only when you tap Check for updates.",
+  "versionCode": 25,
+  "versionName": "1.0.23",
+  "notes": "Logo fits the screen: its white background is removed and margins cut off automatically, option to show the apartment name with the logo. Anti-theft works with the screen off, can't be tapped through, and the siren returns after the alert call. Web dashboard reports residents it could not save.",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "50c26c81edff3bb090c76c7e2588592120cba94d4cad9603a1699154be6bf9a0",
-  "size": 22542111
+  "sha256": "73959b86b721d638ffb58b0631530e479d4c2d10cba80964c589f5ac60ca934b",
+  "size": 22558663
 }
