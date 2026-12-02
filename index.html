@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.19 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: a76e00c5e164b11cc60f9540ff9010f20b1d472835f3efe4e30db82fdac1e62f</p>
+    <div class="meta"><span>Version 1.0.20 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 19891da0912a28c6ae3aaa1f3729101f208e2ab4506e9be2133fe4e64a0dab0c</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -368,7 +368,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
     <div>
       <span class="num">11</span>
       <h3>When a resident calls the gate</h3>
-      <p>Calls from a saved resident show <strong>Incoming call…</strong> with the ringing animation, the flat number and the resident's name, never the number. The watchman taps the green <strong>Answer</strong> (or red <strong>Decline</strong>). Callers who aren't residents are shown with their number.</p>
+      <p>Calls from a saved resident show <strong>Incoming call…</strong> with the ringing animation, the flat number and the resident's name, never the number. The watchman taps the green <strong>Answer</strong> (or red <strong>Decline</strong>). Callers who aren't saved residents are shown as <strong>Private number</strong>: the gate phone never shows any caller's number.</p>
     </div>
     <div class="shots">
       <figure><div class="phone"><img src="img/incoming.jpg" alt="Incoming call from flat 003, Priya Menon, with Answer and Decline" loading="lazy" width="450" height="1000"></div><figcaption>Incoming: flat and name</figcaption></figure>
@@ -722,7 +722,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.19</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.20</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>

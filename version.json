@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.19",
-  "notes": "License keys (lifetime or yearly, checked offline), automatic safety backup before every import and update with Undo, Excel-safe CSV (numbers changed by Excel are refused), and Netscosystems branding in admin.",
+  "versionCode": 22,
+  "versionName": "1.0.20",
+  "notes": "Calls from numbers that are not saved residents now show as Private number: the gate phone never shows a caller's number.",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "a76e00c5e164b11cc60f9540ff9010f20b1d472835f3efe4e30db82fdac1e62f",
+  "sha256": "19891da0912a28c6ae3aaa1f3729101f208e2ab4506e9be2133fe4e64a0dab0c",
   "size": 22477363
 }
