@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.24",
-  "notes": "Web dashboard › Appearance: tick boxes on the logo to convert it to PNG (plain background removed, margins cut off) and to show the apartment name under it. Includes 1.0.23: large auto-fitted logo, anti-theft with the screen off.",
+  "versionCode": 27,
+  "versionName": "1.0.25",
+  "notes": "The apartment logo shows as a full-width banner across the top of the gate screen. Includes 1.0.24 (dashboard ticks: convert logo to PNG, show name with logo) and 1.0.23 (anti-theft with the screen off).",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "b68da219987f0fee895c0f02700c218171adaf56503bc9bed2df964da480ded1",
+  "sha256": "a0549dece56a8fc6270a933fca45beaf7555e80f068597bbf325aa1ec98e045c",
   "size": 22558663
 }
