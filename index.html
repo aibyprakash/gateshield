@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.21 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: efba4f41abb22f1cd0119dc486612acbcd7f39f624185a5d45cb8c909df51ac5</p>
+    <div class="meta"><span>Version 1.0.22 · 22.5 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 50c26c81edff3bb090c76c7e2588592120cba94d4cad9603a1699154be6bf9a0</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -184,7 +184,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div>
     <h2>What you need</h2>
     <div class="toc" aria-label="Guide steps">
-      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a><a href="#s14">CSV import</a><a href="#s15">Web dashboard</a><a href="#s16">Logo &amp; photo</a><a href="#s17">FTP &amp; cable</a><a href="#s18">Wi-Fi &amp; updates</a><a href="#s19">License</a>
+      <a href="#s1">Download</a><a href="#s2">Prepare phone</a><a href="#s3">Install</a><a href="#s4">First open</a><a href="#s5">Admin PIN</a><a href="#s6">Phone app</a><a href="#s7">Floors</a><a href="#s8">Residents</a><a href="#s9">Call mode</a><a href="#s10">Watchman</a><a href="#s11">Incoming</a><a href="#s12">Admin access</a><a href="#s13">Backup</a><a href="#s14">CSV import</a><a href="#s15">Web dashboard</a><a href="#s16">Logo &amp; photo</a><a href="#s17">FTP &amp; cable</a><a href="#s18">Wi-Fi &amp; updates</a><a href="#s19">License</a><a href="#s20">Anti-theft</a>
     </div>
   </div>
   <ul>
@@ -257,7 +257,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <h3>Log in as admin and set your PIN</h3>
       <ol>
         <li>Tap the name at the top of the gate screen ("Main Gate" until you change it) <strong>7 times quickly</strong>. There is no visible admin button, so the watchman won't find it.</li>
-        <li>Enter the starting PIN <code>1234</code>. The login also shows who built the app: cobblewave.</li>
+        <li>Enter the starting PIN <code>1234</code>. The login shows the app's owner, Netscosystems, and its version.</li>
         <li>GateShield makes you choose a new 4 to 8 digit PIN. 1234 is not accepted again.</li>
         <li>At the top of the Admin menu, <strong>Name on top of gate screen</strong>: tap <strong>Edit</strong> to type your apartment or building name (for example "Sunrise Apartments"), or tap one of your building names to use it. It shows centred and bold at the top of the gate screen. To show your apartment's <strong>logo</strong> and a <strong>photo of the building</strong> instead, see <a href="#s16">step 16</a>.</li>
       </ol>
@@ -308,7 +308,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <h3>Add flats and residents</h3>
       <ol>
         <li>Tap a floor, then <strong>Add several</strong>: first flat number (it suggests 101 for floor 1) and how many.</li>
-        <li>Tap a flat and <strong>Add resident</strong>: name and mobile number. Up to 2 residents per flat. The watchman sees the <strong>name</strong> on a big green (1) or orange (2) button, never the number.</li>
+        <li>Tap a flat and <strong>Add resident</strong>: name and mobile number. Up to <strong>5 residents</strong> (phone numbers) per flat. The watchman sees each <strong>name</strong> on a big coloured button (1 green, 2 orange, 3 blue, 4 purple, 5 teal), never the number.</li>
       </ol>
       <p>Only the admin ever sees the numbers. Many flats? Fill a spreadsheet and <a href="#s14">import it as CSV</a>, or add them from a computer with the <a href="#s15">web dashboard</a>.</p>
     </div>
@@ -344,13 +344,13 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <ol>
         <li>The top shows the apartment's <strong>logo</strong> (or name) over a photo of the building. Below it, <strong>FLOOR</strong>: floors 0–9 as big glossy coloured numbers in <strong>two rows</strong>. Tap the floor: under <strong>FLAT NUMBER</strong> its flats appear right below, each with a house symbol. Tap another floor and the flats change. A faded flat has no resident.</li>
         <li>Tap the <strong>flat</strong>. A big blue card shows FLAT and its number, the floor and building, and a person symbol for each resident.</li>
-        <li>Under it is one wide button per resident: <strong>green 1</strong> and <strong>orange 2</strong>, each with the resident's <strong>name</strong> and a round phone button. Big <strong>← Back</strong> at the top. Made for watchmen who are older or cannot read well: numbers, colours and symbols.</li>
+        <li>Under it is one wide button per resident (up to 5): <strong>green 1</strong>, <strong>orange 2</strong>, blue 3, purple 4, teal 5, each with the resident's <strong>name</strong> and a round phone button. Big <strong>← Back</strong> at the top. Made for watchmen who are older or cannot read well: numbers, colours and symbols.</li>
         <li>If the admin switched on visitor details, tap <strong>Add</strong> to enter name, mobile, purpose, vehicle and persons, then <strong>Done</strong>.</li>
         <li>Tap the resident. The call screen shows a person in a circle with <strong>rings moving out</strong> while it calls: <strong>Calling…</strong>, then <strong>Ringing…</strong>, then <strong>Connected 00:12</strong> with a green ring and a timer. The flat number is huge and the name is under it; the number is never shown. <strong>Speaker</strong> and <strong>Mute</strong> buttons, and a big red <strong>End Call</strong>.</li>
         <li>When the call ends, a pop-up asks <strong>"Did the resident allow the visitor?"</strong>: tap the big <strong>green ✓ Allowed</strong>, <strong>red ✗ Not allowed</strong> or <strong>grey ☎ No answer</strong>. The visit is saved to the Visitor log.</li>
         <li>The <strong>Visitor log</strong> shows each visit with a big green ✓ / red ✗ / grey ☎ circle and the flat number. Tap a visit to change the answer later.</li>
         <li>The strip at the top shows the time, date, SIM signal, network and battery. <strong>Double-tap it to lock the screen</strong>: it goes dark with a big clock. <strong>Double-tap anywhere to wake.</strong> Calls and alarms wake it automatically. It also locks by itself after 3 minutes without a touch (Device &amp; lock: Off, 1, 3, 5 or 10 minutes).</li>
-        <li>The <strong>Visitor log</strong> button is always at the bottom. <strong>Notes</strong>, <strong>Alarm</strong> and <strong>Calculator</strong> are <strong>off by default</strong>; the admin turns each on under <strong>Admin → Watchman tools on the gate screen</strong> (or in the web dashboard's Settings).</li>
+        <li>The home screen is kept simple: the <strong>Visitor log</strong> button is <strong>off by default</strong> (the admin always finds the log in Admin). <strong>Notes</strong>, <strong>Alarm</strong> and <strong>Calculator</strong> are <strong>off by default</strong>; the admin turns each on under <strong>Admin → Watchman tools on the gate screen</strong> (or in the web dashboard's Settings).</li>
       </ol>
       <p>"Ringing…": Android reports the same state while the call is dialling and while the resident's phone rings, so GateShield shows "Calling…" for the first seconds, then "Ringing…" until the resident answers.</p>
     </div>
@@ -417,7 +417,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <h3>Add residents from a spreadsheet (CSV)</h3>
       <ol>
         <li>Download the sample: <a href="gateshield-residents-sample.csv" download><strong>gateshield-residents-sample.csv</strong></a>. A clean copy is <strong>always</strong> in the phone's Share folder, in the web dashboard (Files › Always fresh downloads) and in FTP; on the phone, Admin › Import &amp; sharing › <strong>Sample CSV</strong> saves one to Downloads.</li>
-        <li>Open it in Excel or Google Sheets. <strong>One row per flat</strong>: <code>building, floor, flat, resident1_name, resident1_phone, resident2_name, resident2_phone</code>. Leave resident 2 empty if there is only one. Floor 0 can be written 0 or G.</li>
+        <li>Open it in Excel or Google Sheets. <strong>One row per flat</strong>: <code>building, floor, flat, resident1_name, resident1_phone, …, resident5_name, resident5_phone</code>. Up to 5 residents; leave the ones you don't need empty. Floor 0 can be written 0 or G.</li>
         <li><strong>Excel and phone numbers:</strong> Excel turns long numbers into things like <code>9.14544E+11</code> and drops the 0 in 001. The sample and exports are written so Excel keeps them as they are. For new columns or a new file, select the <strong>flat</strong> and <strong>mobile</strong> columns › Format Cells › <strong>Text</strong> <em>before</em> typing. Save as <strong>CSV UTF-8</strong>.</li>
         <li>Import it in one of three ways: the <a href="#s15">web dashboard</a> (Residents › Check file), Admin › Import &amp; sharing › <strong>Import CSV from this phone</strong>, or copy it into the <a href="#s17">Share folder</a> and tap it there.</li>
         <li>GateShield first shows a check: new buildings, floors and flats, residents to add or update, and any problem rows. A mobile number Excel has changed (like <code>9.14544E+11</code>) is <strong>refused</strong> with the line number, never saved wrong. Tap <strong>Import</strong>: a safety backup is made first, and <strong>Undo this import</strong> puts everything back.</li>
@@ -505,7 +505,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <span class="num">18</span>
       <h3>Wi-Fi and updates, inside the app</h3>
       <p><strong>Wi-Fi:</strong> Admin › <strong>Wi-Fi &amp; updates</strong> shows whether the phone is on Wi-Fi and its address. <strong>Choose Wi-Fi network</strong> opens Android's Wi-Fi list inside the gate lock: tap your network, type its password, tap <strong>Done</strong>. The gate locks again when you come back.</p>
-      <p><strong>Updates:</strong> GateShield checks for a new version when it starts and every 6 hours. When one is out, the Admin page shows <strong>"Update available"</strong> at the top, and the web dashboard's Status says so too. The watchman is never disturbed.</p>
+      <p><strong>Updates:</strong> GateShield never checks or installs updates by itself. Tap <strong>Check for updates</strong> (Admin › Wi-Fi, updates &amp; license, or the web dashboard). When one is out, the Admin page shows <strong>"Update available"</strong> at the top, and the web dashboard's Status says so too. The watchman is never disturbed.</p>
       <ol>
         <li>Enter your <strong>license key</strong> once (<a href="#s19">step 19</a>): it also lets the phone download updates.</li>
         <li>Tap <strong>Install update</strong> (on the phone, or in the web dashboard › Updates &amp; license). GateShield makes a <strong>safety backup</strong> first, downloads the update, checks its SHA-256, installs it without questions (it is the device owner) and restarts, still locked. Residents, settings and the visitor log are kept.</li>
@@ -535,6 +535,27 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>When a key is entered, and once a day, the phone checks in with cobblewave (device, app version, time, location; never residents' data). cobblewave can see which phones use each license and can revoke a misused key.</li>
       </ul>
       <p><strong>Buy or renew:</strong> <a href="https://cobblewave.com/gateshield/buy">cobblewave.com/gateshield/buy</a>: choose 1 year (₹10,000) or Lifetime (₹40,000) per gate phone, pay by UPI and enter the payment reference. Once cobblewave confirms the payment, your license key appears on your order page. Keep that page's link. Questions: <a href="https://cobblewave.com/#contact">contact cobblewave</a>.</p>
+    </div>
+  </article>
+
+  <article class="step" id="s20">
+    <div>
+      <span class="num">20</span>
+      <h3>Anti-theft: alarm if the phone leaves the gate</h3>
+      <p>Instead of chaining the phone to the security cabin, GateShield can watch where it is.</p>
+      <ol>
+        <li>Stand at the gate with the phone. Admin › <strong>Device &amp; lock</strong> › Anti-theft alarm › <strong>Save this place as the gate position</strong>.</li>
+        <li>Choose the <strong>alarm distance</strong>: 100 m (default), 200 m or 500 m.</li>
+        <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds.</li>
+      </ol>
+      <p>The phone checks its position every minute. If it is farther than the distance on two checks in a row (so a weak GPS signal in the cabin does not set it off):</p>
+      <ul>
+        <li>a <strong>loud siren</strong> sounds and the screen turns red, <strong>GATE PHONE MOVED</strong>. Only the <strong>admin PIN</strong> stops it, also after a restart;</li>
+        <li>the phone <strong>calls the admin alert number</strong>;</li>
+        <li>it sends an <strong>SMS with a Google Maps link</strong> to the alert numbers (when Android allows the app to send SMS);</li>
+        <li>it reports its location with the license check-in.</li>
+      </ul>
+      <p>Tested on the emulator: moved 497 m away, the alarm, call and SMS came within 2 minutes; a wrong PIN did not stop it, the admin PIN did.</p>
     </div>
   </article>
 </div></main>
@@ -669,13 +690,14 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
       <table class="modes">
         <thead><tr><th>Permission</th><th>Why GateShield needs it</th><th>How it's granted</th></tr></thead>
         <tbody>
-          <tr><td><strong>Make phone calls</strong><br><code>CALL_PHONE</code></td><td>Dial Resident 1 or 2 from the gate SIM (Direct SIM mode).</td><td>Automatically, by device owner</td></tr>
+          <tr><td><strong>Make phone calls</strong><br><code>CALL_PHONE</code></td><td>Dial residents 1–5 from the gate SIM (Direct SIM mode), and the admin's alert number if the phone is stolen.</td><td>Automatically, by device owner</td></tr>
           <tr><td><strong>Phone status</strong><br><code>READ_PHONE_STATE</code></td><td>Pick the SIM on dual-SIM phones, so no "choose SIM" box appears.</td><td>Automatically, by device owner</td></tr>
           <tr><td><strong>Default phone app</strong><br>dialer role</td><td>Show GateShield's own call screen ("Flat 101 · Resident 1") instead of the dialer, which would show the number. Calls are refused until it is set.</td><td>Once, in Device &amp; lock (<a href="#s6">step 6</a>)</td></tr>
           <tr><td><strong>Device owner</strong><br>device admin</td><td>Kiosk lock, start on boot, block home, recents, settings and the status bar, re-lock after restart.</td><td>Once, by the <code>adb</code> command</td></tr>
           <tr><td><strong>Run at startup</strong><br><code>RECEIVE_BOOT_COMPLETED</code></td><td>Open the gate screen and re-lock after every restart.</td><td>At install</td></tr>
           <tr><td><strong>Network status</strong><br><code>ACCESS_NETWORK_STATE</code></td><td>Show Wi-Fi, Mobile or Offline in the app's top status strip, since Android's own status bar is hidden while locked. Time, date, SIM signal and battery need no permission.</td><td>At install</td></tr>
-          <tr><td><strong>Location</strong><br><code>ACCESS_FINE_LOCATION</code></td><td>Sent with the license check-in, so cobblewave knows where each licensed gate phone is.</td><td>Automatically, by device owner (location is switched on)</td></tr>
+          <tr><td><strong>Location</strong><br><code>ACCESS_FINE_LOCATION</code></td><td>License check-in, and the anti-theft alarm that goes off if the phone is carried away from the gate.</td><td>Automatically, by device owner (location is switched on)</td></tr>
+          <tr><td><strong>Send SMS</strong><br><code>SEND_SMS</code></td><td>Anti-theft only: an SMS with the phone's location to the admin's alert numbers if the phone is carried away from the gate.</td><td>By device owner, when Android allows it</td></tr>
           <tr><td><strong>Install updates</strong><br><code>REQUEST_INSTALL_PACKAGES</code></td><td>Install a newer GateShield from inside the app when the admin taps Install update.</td><td>Silently as device owner, otherwise Android asks</td></tr>
           <tr><td><strong>Alarms</strong><br><code>USE_EXACT_ALARM</code></td><td>Ring the watchman's alarms at the exact minute set, even when the phone is idle.</td><td>At install</td></tr>
           <tr><td><strong>Vibration</strong><br><code>VIBRATE</code></td><td>Vibrate while an alarm rings.</td><td>At install</td></tr>
@@ -725,7 +747,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.21</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.22</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
