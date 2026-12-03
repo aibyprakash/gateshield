@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.30",
-  "notes": "GateShield's own loud alarm sounds instead of the phone's ringtone: a police-style siren for the anti-theft alarm and sharp beeps for the watchman alarm, at full alarm volume with an extra loudness boost and vibration, heard even in silent mode.",
-  "url": "https://cobblewave.com/dl/gateshield-1.0.30.apk",
-  "sha256": "8c289ce40534cf1bc0252559b42a0b74949d4fe684469c511bdf642a0f7941b4",
-  "size": 22874191
+  "versionCode": 33,
+  "versionName": "1.0.31",
+  "notes": "Gate position on a free map (OpenStreetMap, no Google): tap the gate on the map on the phone or in the web dashboard's new Anti-theft tab, with address search. Copy buttons for the coordinates, and OpenStreetMap links can be pasted too.",
+  "url": "https://cobblewave.com/dl/gateshield-1.0.31.apk",
+  "sha256": "411dd08c481aa4efc47265cf80b14de8e5644ef32389246c345c70e5dbb659e0",
+  "size": 22906959
 }

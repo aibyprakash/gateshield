@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.30 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 8c289ce40534cf1bc0252559b42a0b74949d4fe684469c511bdf642a0f7941b4</p>
+    <div class="meta"><span>Version 1.0.31 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 411dd08c481aa4efc47265cf80b14de8e5644ef32389246c345c70e5dbb659e0</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -447,7 +447,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>On any computer on the <strong>same Wi-Fi</strong>, type that address in Chrome, Edge or Firefox.</li>
         <li>Log in: user <code>admin</code>, password = your <strong>admin PIN</strong>. Wrong PINs count towards the same lockout as on the phone; the starting PIN 1234 is refused, so change it first (step 5).</li>
       </ol>
-      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks, updates), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Files</strong> (always-fresh sample, residents export and visitor-log export; send any file to the phone from the browser, download or delete files, import a CSV or set a picture with one click), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
+      <p>Tabs: <strong>Status</strong> (counts, lock and phone-app checks, updates), <strong>Residents</strong> (add or change one resident, remove, import CSV, download the sample, export), <strong>Files</strong> (always-fresh sample, residents export and visitor-log export; send any file to the phone from the browser, download or delete files, import a CSV or set a picture with one click), <strong>Appearance</strong> (name, tagline, logo, building photo), <strong>Settings</strong> (names, visitor details, speaker, watchman tools, idle lock), <strong>Anti-theft</strong> (gate position: copy, type, or tap it on an OpenStreetMap map) and <strong>Visitor log</strong> (with CSV download). Changes appear on the gate screen straight away.</p>
       <p>The dashboard stays on, also after a restart, until you switch it off. Call mode, the PIN, backups and the device lock are changed only on the phone.</p>
     </div>
     <div class="shots">
@@ -547,7 +547,10 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
         <li>Set the <strong>gate position</strong> in Admin › <strong>Device &amp; lock</strong> › Anti-theft alarm. The card shows the saved coordinates (or "Not saved yet"). If it says the location permission is missing or location is off, tap <strong>Allow location</strong>. Then either:
           <ul>
             <li>stand at the gate with the phone and tap <strong>Find this phone's position (GPS)</strong>. For up to 80 seconds a countdown shows the coordinates found so far and their accuracy (GPS and the mobile / Wi-Fi network are tried together). A position of 50 m or better is saved by itself; a rougher one can be kept with <strong>Save anyway</strong>; or</li>
-            <li><strong>type the coordinates</strong> (for example <code>12.971600, 77.594600</code>) or <strong>paste a Google Maps link</strong> and tap <strong>Save typed position</strong>. The same works in the web dashboard › <strong>Settings</strong> › Gate position. In Google Maps on a computer, right-click the gate and click the numbers at the top of the menu to copy them.</li>
+            <li><strong>type the coordinates</strong> (for example <code>12.971600, 77.594600</code>) or <strong>paste a Google Maps link</strong> and tap <strong>Save typed position</strong>. In Google Maps on a computer, right-click the gate and click the numbers at the top of the menu to copy them; OpenStreetMap links work too; or</li>
+            <li>tap <strong>Pick on map (OpenStreetMap)</strong>: a free map (no Google, no account) opens with an address search. Tap the gate (or drag the pin), check the red circle that shows the alarm distance, and tap <strong>Use this position</strong>. The map needs internet.</li>
+          </ul>
+          <p>The same is in the web dashboard's <strong>Anti-theft</strong> tab: the saved position with <strong>Copy</strong> and <strong>Open in OpenStreetMap</strong>, a box to type or paste coordinates, and the same map to tap the gate on. On the phone, <strong>Copy</strong> next to the saved coordinates puts them on the clipboard.</p><ul style="display:none">
           </ul></li>
         <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m.</li>
         <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds. The siren is GateShield's own sound (not the phone's ringtone), played at full alarm volume with an extra loudness boost and vibration, and it is heard even when the phone is on silent.</li>
@@ -752,7 +755,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.30</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.31</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
