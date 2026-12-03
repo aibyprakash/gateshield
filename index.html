@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.31 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 411dd08c481aa4efc47265cf80b14de8e5644ef32389246c345c70e5dbb659e0</p>
+    <div class="meta"><span>Version 1.0.32 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 8055971353e7b31722dc9155014737e169cec522898a7d8b17fd9e746184fc6a</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -551,7 +551,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
             <li>tap <strong>Pick on map (OpenStreetMap)</strong>: a free map (no Google, no account) opens with an address search. Tap the gate (or drag the pin), check the red circle that shows the alarm distance, and tap <strong>Use this position</strong>. The map needs internet.</li>
           </ul>
           <p>The same is in the web dashboard's <strong>Anti-theft</strong> tab: the saved position with <strong>Copy</strong> and <strong>Open in OpenStreetMap</strong>, a box to type or paste coordinates, and the same map to tap the gate on. On the phone, <strong>Copy</strong> next to the saved coordinates puts them on the clipboard.</p></li>
-        <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m.</li>
+        <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m. To <strong>test</strong> the alarm, choose <strong>2 m (test)</strong> and walk a few steps away: it starts after about 2 minutes (two checks, one a minute). GPS drifts a few metres even when the phone lies still, so at 2 m it may also go off at the gate: choose 100, 200 or 500 m again after testing.</li>
         <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds. The siren is GateShield's own sound (not the phone's ringtone), played at full alarm volume with an extra loudness boost and vibration, and it is heard even when the phone is on silent.</li>
       </ol>
       <p>The phone checks its position every minute, also with the screen off (a small "anti-theft is on" notification keeps it running). If it is farther than the distance on two checks in a row (so a weak GPS signal in the cabin does not set it off):</p>
@@ -754,7 +754,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.31</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.32</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
