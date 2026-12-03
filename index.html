@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.26 · 22.6 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 675d82f0b4bffa203d1c41f9ba87d93ef193ca17cc6a0f4f76df700f98236289</p>
+    <div class="meta"><span>Version 1.0.27 · 22.6 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: b04a3da000b5acd02ccdb46c2b932d0a421ace963520b01e3ee611527b1429ea</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -544,7 +544,7 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
       <h3>Anti-theft: the phone locks if it leaves the gate</h3>
       <p>Instead of chaining the phone to the security cabin, GateShield can watch where it is.</p>
       <ol>
-        <li>Stand at the gate with the phone. Admin › <strong>Device &amp; lock</strong> › Anti-theft alarm › <strong>Save this place as the gate position</strong>.</li>
+        <li>Stand at the gate with the phone. Admin › <strong>Device &amp; lock</strong> › Anti-theft alarm › <strong>Save this place as the gate position</strong>. A <strong>countdown from 1:20</strong> with a progress bar shows while the phone looks for GPS satellites (first 40 s), then for the mobile / Wi-Fi network position. Keep the phone still near a window or outside. It ends with <strong>Gate position saved (accuracy about X m)</strong>, or asks you to try again if the position was not accurate enough (50 m or better).</li>
         <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m.</li>
         <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds.</li>
       </ol>
@@ -748,7 +748,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.26</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.27</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>

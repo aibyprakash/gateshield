@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.26",
-  "notes": "Anti-theft now locks the whole phone when it is carried more than 200 m (default) from the saved gate position: only the alarm screen, no power menu, notification shade, airplane mode or location switch until the admin PIN. The admin gets an SMS with the location, follow-up SMS while it keeps moving, and an SMS when the alarm is stopped.",
+  "versionCode": 29,
+  "versionName": "1.0.27",
+  "notes": "Saving the gate position shows an 80-second countdown with a progress bar (GPS first, then the mobile / Wi-Fi network position). Includes 1.0.26: the whole phone locks if it is carried beyond the alarm distance, with SMS alerts to the admin.",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "675d82f0b4bffa203d1c41f9ba87d93ef193ca17cc6a0f4f76df700f98236289",
-  "size": 22558659
+  "sha256": "b04a3da000b5acd02ccdb46c2b932d0a421ace963520b01e3ee611527b1429ea",
+  "size": 22575047
 }
