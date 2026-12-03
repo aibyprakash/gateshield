@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.29",
-  "notes": "Updates are more reliable: each version now has its own download file, so the SHA-256 published here always matches the file the phone downloads. If they ever differ, GateShield checks again once and then shows both values. Includes 1.0.28: gate position with live GPS, Allow location and typed coordinates.",
-  "url": "https://cobblewave.com/dl/gateshield-1.0.29.apk",
-  "sha256": "ee0eefb1f4f3979ef3b8ec4d0fe1147baf92f473f1735dc851f9e95236d68012",
-  "size": 22591431
+  "versionCode": 32,
+  "versionName": "1.0.30",
+  "notes": "GateShield's own loud alarm sounds instead of the phone's ringtone: a police-style siren for the anti-theft alarm and sharp beeps for the watchman alarm, at full alarm volume with an extra loudness boost and vibration, heard even in silent mode.",
+  "url": "https://cobblewave.com/dl/gateshield-1.0.30.apk",
+  "sha256": "8c289ce40534cf1bc0252559b42a0b74949d4fe684469c511bdf642a0f7941b4",
+  "size": 22874191
 }
