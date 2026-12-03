@@ -5,4 +5,4 @@ Product page and setup guide for **GateShield**, an Android gate-phone app with 
 - Live at https://gateshield.cobblewave.com (GitHub Pages; the `CNAME` file sets the domain)
 - Page: `index.html`
 - The APK is supplied to cobblewave clients through a private download link. It is not stored in this repository.
-- Current version: 1.0.27, APK SHA-256 `b04a3da000b5acd02ccdb46c2b932d0a421ace963520b01e3ee611527b1429ea`
+- Current version: 1.0.28, APK SHA-256 `cecdacf9e3203a8cb379ebf03eaed68e46206f7ca9c21bc62a29171dedcf3eb1`

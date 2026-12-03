@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.27",
-  "notes": "Saving the gate position shows an 80-second countdown with a progress bar (GPS first, then the mobile / Wi-Fi network position). Includes 1.0.26: the whole phone locks if it is carried beyond the alarm distance, with SMS alerts to the admin.",
+  "versionCode": 30,
+  "versionName": "1.0.28",
+  "notes": "Gate position for anti-theft: shows the saved coordinates, checks the location permission and switch (Allow location button), searches GPS and network together for 80 s with the live coordinates and accuracy on screen, offers Save anyway for a rough fix, and lets you type coordinates or paste a Google Maps link on the phone or in the web dashboard › Settings.",
   "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "b04a3da000b5acd02ccdb46c2b932d0a421ace963520b01e3ee611527b1429ea",
-  "size": 22575047
+  "sha256": "cecdacf9e3203a8cb379ebf03eaed68e46206f7ca9c21bc62a29171dedcf3eb1",
+  "size": 22591431
 }
