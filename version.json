@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.28",
-  "notes": "Gate position for anti-theft: shows the saved coordinates, checks the location permission and switch (Allow location button), searches GPS and network together for 80 s with the live coordinates and accuracy on screen, offers Save anyway for a rough fix, and lets you type coordinates or paste a Google Maps link on the phone or in the web dashboard › Settings.",
-  "url": "https://cobblewave.com/dl/gateshield.apk",
-  "sha256": "cecdacf9e3203a8cb379ebf03eaed68e46206f7ca9c21bc62a29171dedcf3eb1",
+  "versionCode": 31,
+  "versionName": "1.0.29",
+  "notes": "Updates are more reliable: each version now has its own download file, so the SHA-256 published here always matches the file the phone downloads. If they ever differ, GateShield checks again once and then shows both values. Includes 1.0.28: gate position with live GPS, Allow location and typed coordinates.",
+  "url": "https://cobblewave.com/dl/gateshield-1.0.29.apk",
+  "sha256": "ee0eefb1f4f3979ef3b8ec4d0fe1147baf92f473f1735dc851f9e95236d68012",
   "size": 22591431
 }
