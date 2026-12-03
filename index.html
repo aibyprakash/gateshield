@@ -153,8 +153,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       </a>
       <a class="btn ghost" href="#guide">Setup guide</a>
     </div>
-    <div class="meta"><span>Version 1.0.25 · 22.6 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: a0549dece56a8fc6270a933fca45beaf7555e80f068597bbf325aa1ec98e045c</p>
+    <div class="meta"><span>Version 1.0.26 · 22.6 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: 675d82f0b4bffa203d1c41f9ba87d93ef193ca17cc6a0f4f76df700f98236289</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -541,22 +541,22 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
   <article class="step" id="s20">
     <div>
       <span class="num">20</span>
-      <h3>Anti-theft: alarm if the phone leaves the gate</h3>
+      <h3>Anti-theft: the phone locks if it leaves the gate</h3>
       <p>Instead of chaining the phone to the security cabin, GateShield can watch where it is.</p>
       <ol>
         <li>Stand at the gate with the phone. Admin › <strong>Device &amp; lock</strong> › Anti-theft alarm › <strong>Save this place as the gate position</strong>.</li>
-        <li>Choose the <strong>alarm distance</strong>: 100 m (default), 200 m or 500 m.</li>
+        <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m.</li>
         <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds.</li>
       </ol>
       <p>The phone checks its position every minute, also with the screen off (a small "anti-theft is on" notification keeps it running). If it is farther than the distance on two checks in a row (so a weak GPS signal in the cabin does not set it off):</p>
       <ul>
-        <li>a <strong>loud siren</strong> sounds and the screen wakes up red, <strong>GATE PHONE MOVED</strong>. Nothing behind it can be tapped. Only the <strong>admin PIN</strong> stops it, also after a restart;</li>
+        <li>the <strong>whole phone locks</strong> to a red <strong>GATE PHONE MOVED</strong> screen with a loud siren, even if the admin had opened the device. No other app, no settings, no notification shade, no power menu, and airplane mode, the location switch, mobile network settings, USB file transfer and USB debugging are blocked. Only the <strong>admin PIN</strong> unlocks it, also after a restart;</li>
         <li>the phone <strong>calls the admin alert number</strong> (the siren comes back when the call ends);</li>
-        <li>it sends an <strong>SMS with a Google Maps link</strong> to the alert numbers (when Android allows the app to send SMS);</li>
+        <li>it sends the admin an <strong>SMS with a Google Maps link</strong> ("…the phone is now LOCKED…"), then a new location SMS each time it has moved another 200 m (at most every 5 minutes, up to 6), and one more SMS when the alarm is stopped with the PIN (when Android allows the app to send SMS);</li>
         <li>it reports its location with the license check-in.</li>
       </ul>
       <p>Once stopped with the PIN, it stays quiet until the phone has been back at the gate, so it doesn't ring again straight away. Saving the gate position needs a good GPS fix (50 m or better): stand near a window or just outside the cabin.</p>
-      <p>Tested on the emulator: moved 497 m away with the screen off, the alarm, call and SMS came within 2 minutes; a wrong PIN did not stop it, the admin PIN did.</p>
+      <p>Tested on the emulator: moved 497 m away with the screen off, the alarm, call and SMS came within 2 minutes. With the device opened by the admin and Settings in front, the alarm locked the phone back to the alarm screen, Home and the notification shade no longer worked, and airplane mode was blocked. A wrong PIN did not stop it; the admin PIN did, and the phone went back to the normal gate lock.</p>
     </div>
   </article>
 </div></main>
@@ -748,7 +748,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.25</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.26</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
