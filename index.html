@@ -157,8 +157,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
         Brochure (PDF)
       </a>
     </div>
-    <div class="meta"><span>Version 1.0.32 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
-    <p class="sha">Clients receive a private download link. APK SHA-256: 8055971353e7b31722dc9155014737e169cec522898a7d8b17fd9e746184fc6a</p>
+    <div class="meta"><span>Version 1.0.33 · 22.9 MB</span><span>Android 9 or newer</span><span>For cobblewave clients</span></div>
+    <p class="sha">Clients receive a private download link. APK SHA-256: e49b96b5dbf57bead06fdbf8afcb4b1dc6d3e24ab92858e50d7752fd9c7dc358</p>
   </div>
   <div class="phones" aria-label="GateShield screens">
     <div class="phone"><img src="img/gate-flats.jpg" alt="Gate screen with the apartment logo, glossy floor tiles 0 to 9 and flat tiles over a building photo" width="450" height="1000"></div>
@@ -185,7 +185,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <div>
     <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF8A80" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
     <h3>Anti-theft digital fencing</h3>
-    <p>Set the gate's position (GPS, a free OpenStreetMap map, or typed coordinates) and a fence of 100, 200 or 500 m. If the phone is carried outside it, the whole phone locks to a red alarm screen with a loud siren, and the admin gets an SMS with the location and a call. Only the admin PIN stops it. <a href="#s20" style="color:#4FC3F7">How it works</a></p>
+    <p>Set the gate's position (GPS, a free OpenStreetMap map, or typed coordinates) and a fence of 100, 200 or 500 m. If the phone is carried outside it, it first beeps a warning every 30 seconds; if it stays out, the whole phone locks to a red alarm screen with a loud siren, and the admin gets an SMS with the location and a call. Only the admin PIN stops it. <a href="#s20" style="color:#4FC3F7">How it works</a></p>
   </div>
   <div>
     <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4FC3F7" d="M3 4h18v12H3zm2 2v8h14V6zM8 18h8v2H8z"/></svg></div>
@@ -570,10 +570,12 @@ adb shell dpm set-device-owner com.gatecall.intercom/.kiosk.AdminReceiver</pre><
             <li>tap <strong>Pick on map (OpenStreetMap)</strong>: a free map (no Google, no account) opens with an address search. Tap the gate (or drag the pin), check the red circle that shows the alarm distance, and tap <strong>Use this position</strong>. The map needs internet.</li>
           </ul>
           <p>The same is in the web dashboard's <strong>Anti-theft</strong> tab: the saved position with <strong>Copy</strong> and <strong>Open in OpenStreetMap</strong>, a box to type or paste coordinates, and the same map to tap the gate on. On the phone, <strong>Copy</strong> next to the saved coordinates puts them on the clipboard.</p></li>
-        <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m. To <strong>test</strong> the alarm, choose <strong>2 m (test)</strong> and walk a few steps away: it starts after about 2 minutes (two checks, one a minute). GPS drifts a few metres even when the phone lies still, so at 2 m it may also go off at the gate: choose 100, 200 or 500 m again after testing.</li>
+        <li>Choose the <strong>alarm distance</strong> from the saved gate position: 100 m, 200 m (default) or 500 m. To <strong>test</strong> the alarm, choose <strong>2 m (test)</strong> and walk a few steps away: the warning beeps start within about a minute and the full alarm after about 4 minutes. GPS drifts a few metres even when the phone lies still, so at 2 m it may also go off at the gate: choose 100, 200 or 500 m again after testing.</li>
         <li>Enter the <strong>admin alert number</strong> (and a second one for SMS if you like), tap <strong>Save numbers</strong>, then switch the alarm <strong>on</strong>. <strong>Test siren</strong> plays it for 3 seconds. The siren is GateShield's own sound (not the phone's ringtone), played at full alarm volume with an extra loudness boost and vibration, and it is heard even when the phone is on silent.</li>
       </ol>
-      <p>The phone checks its position every minute, also with the screen off (a small "anti-theft is on" notification keeps it running). If it is farther than the distance on two checks in a row (so a weak GPS signal in the cabin does not set it off):</p>
+      <p>The phone checks its position every minute, also with the screen off (a small "anti-theft is on" notification keeps it running).</p>
+      <p><strong>First a warning.</strong> On the first 3 checks outside the fence (about 3 minutes) it only beeps softly every 30 seconds, and the gate screen shows a yellow line: "This phone is … m from the gate. Bring it back now, or it will lock and alert the admin." Back inside, the warning stops. So a short GPS glitch never locks the phone.</p>
+      <p><strong>If it is still outside on the 4th check:</strong></p>
       <ul>
         <li>the <strong>whole phone locks</strong> to a red <strong>GATE PHONE MOVED</strong> screen with a loud siren, even if the admin had opened the device. No other app, no settings, no notification shade, no power menu, and airplane mode, the location switch, mobile network settings, USB file transfer and USB debugging are blocked. Only the <strong>admin PIN</strong> unlocks it, also after a restart;</li>
         <li>the phone <strong>calls the admin alert number</strong> (the siren comes back when the call ends);</li>
@@ -773,7 +775,7 @@ Active admin set to component com.gatecall.intercom/.kiosk.AdminReceiver</pre></
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <span><strong style="color:#fff">GateShield 1.0.32</strong> · package com.gatecall.intercom · Android 9+</span>
+  <span><strong style="color:#fff">GateShield 1.0.33</strong> · package com.gatecall.intercom · Android 9+</span>
   <span>Tested on an Android 16 emulator: lock, admin setup, masked calls, visitor log, restart.</span>
   <span>© 2026 Netscosystems. All rights reserved.</span>
   <a class="credit" href="https://cobblewave.com/"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><g fill="#0F9C8C"><rect x="37.64" y="41.23" width="13.5" height="13.5" rx="3.8" transform="rotate(-302 44.39 47.98)"/><rect x="24.33" y="44.04" width="13.5" height="13.5" rx="3.8" transform="rotate(-256 31.08 50.79)"/><rect x="12.61" y="36.06" width="13.5" height="13.5" rx="3.8" transform="rotate(-210 19.36 42.81)"/><rect x="10.12" y="21.51" width="13.5" height="13.5" rx="3.8" transform="rotate(-164 16.87 28.26)"/><rect x="19.24" y="9.16" width="13.5" height="13.5" rx="3.8" transform="rotate(-118 25.99 15.91)"/></g><rect x="40.38" y="6.46" width="13.5" height="13.5" rx="3.8" transform="rotate(-82 47.13 13.21)" fill="#F4F1EA"/></svg><span>Powered by <b>cobblewave</b></span></a>
