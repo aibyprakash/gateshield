@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.33",
-  "notes": "Anti-theft warns first: outside the fence the phone beeps softly every 30 seconds for about 3 minutes and the gate screen asks for it to be brought back. Only if it stays outside does the full alarm start (phone locked, siren, SMS and call to the admin).",
-  "url": "https://cobblewave.com/dl/gateshield-1.0.33.apk",
-  "sha256": "e49b96b5dbf57bead06fdbf8afcb4b1dc6d3e24ab92858e50d7752fd9c7dc358",
-  "size": 22923919
+  "versionCode": 36,
+  "versionName": "1.0.34",
+  "notes": "When the fence is crossed, a big alert appears: GO BACK TO THE GATE, with a 3-minute countdown to the lock and a soft beep every 30 seconds. Back inside, it stops; if the countdown ends outside, the full alarm starts (phone locked, siren, SMS and call to the admin).",
+  "url": "https://cobblewave.com/dl/gateshield-1.0.34.apk",
+  "sha256": "97e594a5f76505f317ec16096a0454383e05ca8e996bef307fdb0de2a5df3ca1",
+  "size": 22940299
 }
