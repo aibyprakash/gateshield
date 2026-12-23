@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "1.0.34",
-  "notes": "When the fence is crossed, a big alert appears: GO BACK TO THE GATE, with a 3-minute countdown to the lock and a soft beep every 30 seconds. Back inside, it stops; if the countdown ends outside, the full alarm starts (phone locked, siren, SMS and call to the admin).",
-  "url": "https://cobblewave.com/dl/gateshield-1.0.34.apk",
-  "sha256": "97e594a5f76505f317ec16096a0454383e05ca8e996bef307fdb0de2a5df3ca1",
-  "size": 22940299
+  "versionCode": 39,
+  "versionName": "1.0.37",
+  "notes": "Calls last at most 90 seconds: once answered (incoming or outgoing) the call screen counts down \"Call ends in 1:30\" and the call ends by itself, so the gate line is free for the next visitor. Emergency calls are never cut.",
+  "url": "https://cobblewave.com/dl/gateshield-1.0.37.apk",
+  "sha256": "89d7b8ae853664b235f28ffc8abf138924dba9b14b618657f6f49d3010564106",
+  "size": 22940339
 }
